@@ -3,6 +3,10 @@
 @use "typography";
 @use "util";
 
+// Check & radio items
+$-check-item: ".item_M3qk4j[aria-checked]:not(.switchItem_M3qk4j)";
+$-label-indent: calc(var(--spacing) + #{popover.$icon-size} - 2px);
+
 .caret_M3qk4j {
 	@include util.icon("right");
 
@@ -22,7 +26,7 @@
 .groupLabel_M3qk4j {
 	@include popover.title;
 
-	margin-inline-start: calc(var(--spacing) + popover.$icon-size - 2px);
+	margin-inline-start: var(---label-indent);
 }
 
 .iconContainer_M3qk4j {
@@ -55,8 +59,14 @@
 		color: var(--popover-fg-color);
 	}
 
+	// Even where the menu-wide check below doesn't apply (virtualized lists)
+	&[aria-checked]:not(.switchItem_M3qk4j) {
+		---label-indent: #{$-label-indent};
+	}
+
 	.vc-icon,
-	.iconContainerLeft_M3qk4j {
+	.iconContainerLeft_M3qk4j,
+	.iconContainer_M3qk4j:has(> .icon_M3qk4j) {
 		display: none;
 	}
 
@@ -81,7 +91,7 @@
 
 .label_M3qk4j {
 	color: inherit;
-	margin-inline-start: calc(var(--spacing) + popover.$icon-size - 2px);
+	margin-inline-start: var(---label-indent);
 
 	[data-text-variant] {
 		color: inherit;
@@ -96,12 +106,19 @@
 .menu_M3qk4j {
 	@include popover.container;
 
+	// Each (sub)menu decides on its own
+	---label-indent: 0px;
 	padding: 0;
 }
 
 .scroller_M3qk4j {
 	overflow: auto;
 	padding: var(--menu_margin);
+
+	// Labels only make room for the check/radio indicators if the menu has any
+	&:has(> [role="group"] > #{$-check-item}, > #{$-check-item}) {
+		---label-indent: #{$-label-indent};
+	}
 }
 
 .scrollerWithScrollbar_M3qk4j {
