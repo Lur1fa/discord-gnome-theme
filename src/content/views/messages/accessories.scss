@@ -162,6 +162,11 @@
 		border-block-end: 1px solid var(--card-shade-color);
 		border-radius: var(--card_radius) var(--card_radius) 0 0;
 		min-height: unset;
+
+		// Keep the scrollbar out of the rounded corners
+		&::-webkit-scrollbar-track {
+			margin-block-start: var(--card_radius);
+		}
 	}
 }
 

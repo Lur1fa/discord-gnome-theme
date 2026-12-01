@@ -87,12 +87,6 @@
 	}
 }
 
-// File preview, its text starts at the top edge. Keep the scrollbar out of the
-// rounded corner.
-.modalTextContainer_BOOBu-::-webkit-scrollbar-track {
-	margin-block-start: var(--window_radius);
-}
-
 .header_dvN-MP {
 	padding: var(--dialog-spacing);
 	padding-block-end: 0;
