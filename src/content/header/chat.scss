@@ -256,6 +256,8 @@
 	pointer-events: all;
 	position: fixed;
 	position-anchor: --chat-topic;
+	// It's inside the titlebar
+	-webkit-app-region: no-drag;
 
 	// Visible banner
 	.content_pog62O:nth-child(3) & {

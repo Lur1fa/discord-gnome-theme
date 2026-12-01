@@ -102,10 +102,16 @@ li:has(> .wrapper_TNyK-N > [id^="channels-"]),
 }
 
 // Rows above the channels, like "Server Guide" and "Events"
-.basicChannelRowLink_TNyK-N .icon_TNyK-N {
-	display: block;
-	height: var(--icon-size);
-	width: var(--icon-size);
+.basicChannelRowLink_TNyK-N {
+	.icon_TNyK-N {
+		display: block;
+		height: var(--icon-size);
+		width: var(--icon-size);
+	}
+
+	.name_TNyK-N {
+		line-height: var(--channels-name-line-height);
+	}
 }
 
 $-row-icons: (
