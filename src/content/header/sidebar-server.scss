@@ -39,6 +39,8 @@
 	border-radius: 0;
 	padding: var(--spacing);
 	-webkit-app-region: drag;
+	// Above the channel list, for the tooltip
+	z-index: 2;
 }
 
 .guildIconV2Container_DV_ZH5,
@@ -63,6 +65,7 @@
 
 	&:hover::after {
 		content: var(--text);
+		line-height: normal;
 		// prettier-ignore
 		inline-size: calc(
 			var(--custom-guild-sidebar-width)
