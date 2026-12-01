@@ -147,13 +147,15 @@ $-label-indent: calc(var(--spacing) + #{popover.$icon-size} - 2px);
 	}
 }
 
-// Server menu, empty without the "Server Boost" item (hidden by Discord Adblock)
-#guild-header-popout
-	[role="group"]:has(> #guild-header-popout-premium-subscribe:only-child) {
-	&,
-	& + .separator_M3qk4j {
-		display: none;
-	}
+// Groups emptied by Discord Adblock, and the separator before them (or after,
+// if first). Otherwise two separators end up together.
+$-adblock-item: ":is(#channel-context-favorite-channel, #guild-header-popout-premium-subscribe, #user-context-favorite-channel):only-child";
+$-adblock-group: '[role="group"]:has(> #{$-adblock-item})';
+
+#{$-adblock-group},
+.separator_M3qk4j:has(+ [role="group"] > #{$-adblock-item}),
+#{$-adblock-group}:not(.separator_M3qk4j + *) + .separator_M3qk4j {
+	display: none;
 }
 
 #switch-accounts-submenu {
