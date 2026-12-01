@@ -33,7 +33,7 @@ A GNOME theme for Discord, following the Adwaita style & GNOME Human Interface G
 Copy the following into the text box located in Settings > Themes > Online Themes:
 
 ```
-https://raw.githubusercontent.com/ricewind012/discord-gnome-theme/master/gnome.theme.css
+https://raw.githubusercontent.com/Lur1fa/discord-gnome-theme/master/gnome.theme.css
 ```
 
 If you'd like to configure it, put [gnome.theme.css][css-main] in `~/.config/vesktop/themes`. It's still updated automatically.
