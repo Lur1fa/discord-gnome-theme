@@ -24,10 +24,11 @@
 	overflow: auto;
 	padding: 0;
 
-	& > div > div {
+	// Not the virtualized list's spacer
+	& > div > div:not([aria-hidden="true"]) {
 		@include controls.card-in-container(
 			$activatable-selector: "&:not(.sectionTitle_wVFOQW)",
-			$first-selector: "&:first-child",
+			$first-selector: '&:nth-child(1 of :not([aria-hidden="true"]))',
 			$last-selector: "&:last-child"
 		);
 
