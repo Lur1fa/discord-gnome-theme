@@ -115,6 +115,11 @@ $-label-indent: calc(var(--spacing) + #{popover.$icon-size} - 2px);
 	overflow: auto;
 	padding: var(--menu_margin);
 
+	// Keep the scrollbar out of the rounded corners
+	&::-webkit-scrollbar-track {
+		margin-block: var(--popover_radius);
+	}
+
 	// Labels only make room for the check/radio indicators if the menu has any
 	&:has(> [role="group"] > #{$-check-item}, > #{$-check-item}) {
 		---label-indent: #{$-label-indent};
