@@ -49,7 +49,8 @@ html[style*="font-size: 100%"] {
 }
 
 :where([data-text-variant^="body-sm"]),
-:where([data-text-variant^="body-xs"]) {
+// Not badges, which have their own colors
+:where([data-text-variant^="body-xs"]:not(.base_lMvXrQ)) {
 	@extend %caption;
 }
 
