@@ -147,6 +147,15 @@ $-label-indent: calc(var(--spacing) + #{popover.$icon-size} - 2px);
 	}
 }
 
+// Server menu, empty without the "Server Boost" item (hidden by Discord Adblock)
+#guild-header-popout
+	[role="group"]:has(> #guild-header-popout-premium-subscribe:only-child) {
+	&,
+	& + .separator_M3qk4j {
+		display: none;
+	}
+}
+
 #switch-accounts-submenu {
 	.activeIcon_lZtGs8 {
 		@include util.icon("check-plain");

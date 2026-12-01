@@ -84,7 +84,7 @@
 }
 
 // "Browse channels", since it's fucking useless
-.basicChannelRowLink_TNyK-N,
+li:has(> .wrapper_TNyK-N > [id^="channels-"]),
 .sectionDivider_ysO7Gy,
 .sectionDivider_ysO7Gy + [style="height: 12px;"] {
 	display: none;
@@ -99,6 +99,29 @@
 
 .icon_TNyK-N {
 	display: none;
+}
+
+// Rows above the channels, like "Server Guide" and "Events"
+.basicChannelRowLink_TNyK-N .icon_TNyK-N {
+	display: block;
+	height: var(--icon-size);
+	width: var(--icon-size);
+}
+
+$-row-icons: (
+	"home-tab": "info-outline",
+	"members": "org.gnome.Settings-users",
+	"upcoming-events": "x-office-calendar",
+);
+
+@each $id, $icon in $-row-icons {
+	.wrapper_TNyK-N:has(> [id^="#{$id}-"]) .icon_TNyK-N {
+		@include util.icon($icon);
+
+		path {
+			display: none;
+		}
+	}
 }
 
 :where(.iconContainer_TNyK-N) {
