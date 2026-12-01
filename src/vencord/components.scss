@@ -104,6 +104,20 @@
 		}
 	}
 
+	// Icons without their own class, matched by the start of their path
+	$-icons-by-path: (
+		// EyeIcon (PreviewMessage)
+		"M22.89 11.7": "eye-open-negative-filled",
+		// HistoryIcon (MessageLogger)
+		"M5.63606 18.3639": "history-undo"
+	);
+
+	@each $k, $v in $-icons-by-path {
+		&:has(> path[d^="#{$k}"]) {
+			--icon: icon(#{$v});
+		}
+	}
+
 	& > * {
 		display: none;
 	}

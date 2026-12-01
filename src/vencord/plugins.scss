@@ -6,8 +6,11 @@
 }
 
 // PreviewMessage
-// Undo the plugin's inline offset, which misaligns it with the other buttons
-.vc-chatbar-button > [aria-label="Preview Message"] {
+// Undo the plugin's inline offsets on its button and on its (eye) icon in the
+// settings, which misalign them with the other ones
+.vc-chatbar-button > [aria-label="Preview Message"],
+.vc-icon:has(> path[d^="M22.89 11.7"]) {
+	scale: none;
 	translate: none;
 }
 
