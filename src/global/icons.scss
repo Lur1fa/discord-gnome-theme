@@ -29,6 +29,11 @@
 	--icon: icon("window-close");
 }
 
+// Server event recurrences
+[aria-label^="More options, "] {
+	--icon: icon("menu");
+}
+
 // Common
 @include -gen-icons(
 	"aria-label",
