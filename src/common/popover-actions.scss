@@ -1,20 +1,40 @@
 @use "controls";
+@use "popover";
 
 .button_Z0MHyc {
-	@include controls.osd-like-button;
+	@include controls.icon-button;
+
+	color: inherit;
 
 	&.dangerous_Z0MHyc {
 		color: var(--destructive-color);
 	}
 }
 
-.separator_Z0MHyc {
-	@include controls.osd-like-separator;
+.separator_Z0MHyc,
+.popover_DpHsW6 .separator_DpHsW6 {
+	background-color: color-mix(
+		in srgb,
+		currentColor var(--border-opacity),
+		transparent
+	);
+	height: calc(var(--icon-button-size) - var(--spacing-2x));
+	margin: 0 var(--menu_margin);
+	width: 1px;
 }
 
 .wrapper_Z0MHyc {
-	@include controls.osd-like-button-group;
+	@include popover.container;
 
-	box-shadow: none;
+	color: var(--popover-fg-color);
 	height: unset;
+	padding: var(--menu_margin);
+
+	// Discord's box-shadow has !important
+	&.popover_DpHsW6.popover_DpHsW6 {
+		&,
+		&:hover {
+			box-shadow: var(--popover_shadow);
+		}
+	}
 }

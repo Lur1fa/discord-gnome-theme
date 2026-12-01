@@ -1,5 +1,3 @@
-@use "controls";
-
 .chat_z_gUBg {
 	border: none;
 	border-radius: 0;
@@ -11,8 +9,9 @@
 
 // Message actions
 .container_V_VY9Q {
+	// toolbar's padding & border
 	inset-block-start: calc(
-		var(--icon-button-size) * -1 - #{controls.$osd-like-padding} * 2
+		var(--icon-button-size) * -1 - var(--menu_margin) * 2 - 2px
 	);
 	padding: 0;
 }
@@ -109,11 +108,7 @@
 	}
 }
 
-// D*scord put an !important here, el mao
 .popover_DpHsW6.popover_DpHsW6 {
-	border: none;
-	box-shadow: none;
-
 	.hoverBarButton_DpHsW6 {
 		// :has is for reactions
 		&:is([aria-label="Copy Message ID"], :has(> .buttonContent_DpHsW6)) {
@@ -126,9 +121,5 @@
 				transform: none;
 			}
 		}
-	}
-
-	.separator_DpHsW6 {
-		@include controls.osd-like-separator;
 	}
 }
