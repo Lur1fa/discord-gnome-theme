@@ -62,8 +62,6 @@
 
 .headerTabs_LSviKk {
 	margin: 0;
-	// Shrink when there are 2 buttons, instead of overflowing the header and
-	// pushing the first tab off the (row-reversed) start
 	min-width: 0;
 	width: 100%;
 
@@ -71,7 +69,6 @@
 		flex: none;
 	}
 
-	// Whatever doesn't fit scrolls out at the end
 	[role="tablist"] {
 		margin: 0;
 		overflow-x: auto;

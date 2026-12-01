@@ -143,13 +143,9 @@
 	}
 
 	.label_M3qk4j:has(.userMenuItem_lZtGs8) {
-		// The avatar takes the place of the icon
 		margin-inline-start: 0;
-		// Room for the check mark
 		padding-inline-end: calc(var(--icon-size) + var(--spacing));
 
-		// Label marquee wrapper - it's "position: relative", which would make
-		// it the containing block of the check mark instead of the menu item
 		.text_cmkR8z {
 			position: static;
 		}
