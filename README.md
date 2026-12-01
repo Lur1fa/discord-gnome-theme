@@ -1,5 +1,8 @@
 # Discord GNOME Theme
 
+> [!NOTE]
+> This is a fork of [ricewind012/discord-gnome-theme](https://github.com/ricewind012/discord-gnome-theme) that fixes bugs with current versions of Discord and Vencord. The theme itself is ricewind's work; see the [changes from upstream](https://github.com/ricewind012/discord-gnome-theme/compare/master...Lur1fa:discord-gnome-theme:master).
+
 A GNOME theme for Discord, following the Adwaita style & GNOME Human Interface Guidelines (with whatever the Discord CSS lets me do).
 
 <picture>
