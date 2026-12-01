@@ -73,6 +73,9 @@
 
 .container_dvN-MP {
 	--custom-modal-padding-block-start: var(--dialog-spacing);
+	// For content cancelling out the padding, which is removed below
+	--custom-modal-padding-bottom: 0px;
+	--custom-modal-padding-top: 0px;
 
 	@include dialog.container;
 
