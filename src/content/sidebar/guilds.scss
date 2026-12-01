@@ -15,6 +15,32 @@
 	}
 }
 
+// Expanded folder's server list. Discord sets its height in JS using its own
+// spacing values, not the theme's smaller ones, so every server would add more
+// blank space at the bottom. Size it to the content and animate it here instead.
+.folderGuildsList_RTMSuZ {
+	height: 0;
+	interpolate-size: allow-keywords;
+
+	.full-motion & {
+		transition: height var(--custom-folder-item-animation-duration)
+			var(--ease-out-quad);
+	}
+
+	.isExpanded_RTMSuZ & {
+		height: auto;
+
+		@starting-style {
+			height: 0;
+		}
+	}
+
+	// Bottom padding, included in Discord's height
+	& > :last-child {
+		margin-block-end: var(--custom-folder-padding);
+	}
+}
+
 .guilds_pog62O {
 	margin: 0;
 	mask: none;

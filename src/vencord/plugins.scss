@@ -5,6 +5,12 @@
 	--icon: icon("edit-copy");
 }
 
+// PreviewMessage
+// Undo the plugin's inline offset, which misaligns it with the other buttons
+.vc-chatbar-button > [aria-label="Preview Message"] {
+	translate: none;
+}
+
 // ReadAllNotificationsButton
 .vc-ranb-button {
 	@include controls.icon-button-with-tooltip(

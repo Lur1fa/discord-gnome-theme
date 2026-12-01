@@ -46,7 +46,11 @@
 		"Forward": "mail-forward",
 		"Open in Browser": "external-link",
 		"Zoom In": "loupe-plus-large",
-		"Zoom Out": "loupe-minus-large"
+		"Zoom Out": "loupe-minus-large",
+
+		// User profile modal, editing panel
+		"Hide Styles": "sidebar-show",
+		"Show Styles": "larger-brush"
 	)
 );
 
@@ -72,6 +76,9 @@
 @include -gen-icons(
 	"aria-label",
 	(
+		// Chat toolbar
+		"Jump to Top": "go-top",
+
 		// Message form
 		"Disable Game Activity": "xbox-controller",
 		"Disable Silent Message": "bell-outline",
@@ -81,10 +88,14 @@
 		"Enable Silent Typing": "keyboard3-none",
 		"Encrypt Message": "padlock2",
 		"Open Translate Modal": "translate",
+		"Preview Message": "eye-open-negative-filled",
 
 		// Message actions
 		"Clear history": "history-undo",
+		// ViewRaw, label depends on the "clickMethod" plugin setting
+		"Copy Raw (Left Click) / View Raw (Right Click)": "code",
 		"Translate": "translate",
+		"View Raw (Left Click) / Copy Raw (Right Click)": "code",
 
 		// User profile popout
 		"View Reviews": "notepad"
