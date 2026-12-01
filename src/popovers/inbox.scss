@@ -31,13 +31,19 @@
 }
 
 .controls_LSviKk {
-	// for the ONLY mana icon button there
+	// Mentions tab's "Filter" mana icon button
 	--icon: icon("funnel");
 
 	gap: var(--spacing);
 
 	[role="button"]:not(.focusTarget_EEwkB0) {
 		@include controls.icon-button;
+	}
+
+	// Unread tab's mana icon button. Not on the container, which has the same
+	// label.
+	[aria-label="Mark All as Read"] {
+		--icon: icon("check-plain");
 	}
 }
 
