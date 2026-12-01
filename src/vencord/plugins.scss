@@ -25,10 +25,14 @@
 
 	border-radius: 50%;
 	font-size: 0;
-	margin: auto;
+	margin: 0;
+	margin-inline-start: calc(
+		(var(--custom-guild-list-width) - var(--guildbar-avatar-size)) / 2
+	);
 	min-height: var(--guildbar-avatar-size);
 
-	&::after {
+	// It has no aria-label
+	&:hover::after {
 		content: "Read all";
 	}
 }
