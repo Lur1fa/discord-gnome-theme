@@ -1,0 +1,17 @@
+@use "popover";
+
+// GIFs, stickers, emojis and apps. The contents cover Discord's outline.
+.contentWrapper_dyDYQj,
+.contentWrapper_Z0Mo0M {
+	@include popover.container;
+
+	padding: 0;
+}
+
+.contentWrapper_dyDYQj {
+	padding-block-start: var(--space-16);
+
+	&::after {
+		display: none;
+	}
+}

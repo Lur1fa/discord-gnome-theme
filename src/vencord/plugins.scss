@@ -45,3 +45,29 @@
 		display: initial;
 	}
 }
+
+// CharacterCounter
+// At the text field's end instead of under the buttons
+.channelTextArea_2x8-Qn {
+	anchor-scope: --char-counter;
+
+	.editor_SHcSVi {
+		anchor-name: --char-counter;
+	}
+
+	// "2000/2000", at the counter's font size
+	&:has(> .vc-charCounter-counter) .editor_SHcSVi {
+		padding-inline-end: calc(9px + 9ch * 0.82 + var(--spacing));
+	}
+}
+
+.vc-charCounter-counter {
+	// Text field padding, and one line of its text
+	bottom: calc(anchor(bottom) + 8px);
+	font-size: calc(var(--document-font-size) * 0.82);
+	font-variant-numeric: tabular-nums;
+	inset-inline-end: calc(anchor(end) + 9px);
+	inset-inline-start: auto;
+	line-height: calc(var(--document-font-size) * 1.2);
+	position-anchor: --char-counter;
+}
