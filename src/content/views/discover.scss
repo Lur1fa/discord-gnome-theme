@@ -13,6 +13,49 @@
 	}
 }
 
+// App cards, matched to the server cards above
+.card_ZlNLGi {
+	min-height: 320px;
+
+	// Banner, 16:9 otherwise
+	.header_ZlNLGi > :first-child {
+		aspect-ratio: auto;
+		height: 146px;
+		overflow: hidden;
+
+		:is(img, video) {
+			height: 100%;
+			object-fit: cover;
+			width: 100%;
+		}
+	}
+
+	// 48px with its frame otherwise, servers have it around
+	.avatar_ZlNLGi {
+		border-radius: 30%;
+		box-sizing: content-box;
+	}
+
+	.appDetails_ZlNLGi {
+		padding: 6px 16px 10px;
+	}
+
+	.description_ZlNLGi {
+		font-weight: normal;
+	}
+}
+
+// Apps grid, like the servers'
+.content_efZcjx,
+.content_KgtmZq {
+	gap: var(--space-md);
+	grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+}
+
+.content_KgtmZq {
+	padding: var(--space-md) var(--space-lg);
+}
+
 .container_I4BhVZ {
 	border: none;
 }
@@ -54,7 +97,7 @@
 	background-color: var(--window-bg-color);
 	block-size: unset;
 	padding-block: var(--spacing);
-	padding-inline-start: calc(var(--icon-button-size) + var(--spacing-2x));
+	padding-inline-start: var(--spacing);
 	padding-inline-end: var(--chat-header-right-padding);
 
 	&::after {
@@ -79,9 +122,9 @@
 		max-inline-size: unset;
 	}
 
+	// Before the tabs, which Discord fits into the space left
 	.search_B1ffsk {
-		inset-inline-start: var(--spacing);
-		position: absolute;
+		order: -1;
 	}
 
 	.tabs_uP9HND {
