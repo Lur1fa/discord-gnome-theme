@@ -61,17 +61,6 @@
 		@extend %-tab-header;
 		@extend %heading;
 	}
-
-	& > div > .sectionTitle__7bffb {
-		@extend %-tab-header;
-
-		& > * {
-			@extend %-center-text;
-			@extend %heading;
-
-			margin: 0;
-		}
-	}
 }
 
 // Server settings
@@ -84,8 +73,8 @@
 	div:not([class]) > h2[data-text-variant="heading-lg/semibold"],
 	// Boost Perks
 	#boost_perks-tab > main > h2,
-	// Emoji/Bans
-	:is(.emojiSettings_XTvD56, .container_zS9TPG) .sectionTitle__7bffb > h2,
+	// Emoji
+	.emojiSettings_XTvD56 > .stack_TWWX0S > .stack_TWWX0S > h2:first-child,
 	// Members
 	.header_mg3aTC > h2,
 	// Roles
@@ -101,7 +90,7 @@
 	// Server Templates
 	#guild_templates-tab > div > h2,
 	// Audit logs
-	.formTitle__5906b {
+	.customHeader_ohxi6x > h2 {
 		@extend %-center-text;
 		@extend %-tab-header;
 		@extend %heading;

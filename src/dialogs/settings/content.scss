@@ -14,7 +14,6 @@ $-including-title: '[style="gap: var(--space-8); padding-top: var(--space-8);"]'
 
 .baseSettingWrapper_4Z2WJy {
 	@include controls.card-in-container(
-		$activatable-selector: "&.clickable__32428 ",
 		$first-selector:
 			".stack_TWWX0S[data-direction='vertical'] > .container_Gl6U0S:first-child > &",
 		$last-selector:
@@ -168,7 +167,8 @@ $-including-title: '[style="gap: var(--space-8); padding-top: var(--space-8);"]'
 }
 
 // for banner
-.contentTransitionWrap__23e6b {
+.contentRegion_jnk11m
+	> :is(.contentRegionScroller_jnk11m, .customColumn_jnk11m) {
 	width: 100%;
 }
 
