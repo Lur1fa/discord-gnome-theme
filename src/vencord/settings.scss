@@ -141,6 +141,11 @@
 	gap: 0;
 }
 
+// Online Themes
+.vc-settings-theme-links {
+	@include controls.text-field;
+}
+
 .vcd-settings-category {
 	margin-block-end: 34px;
 }

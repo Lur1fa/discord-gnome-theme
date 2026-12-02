@@ -10,3 +10,22 @@
 		background-color: color-mix(in srgb, currentColor 60%, transparent);
 	}
 }
+
+// Unstyled otherwise, e.g. Vencord's Online Themes. Like Discord's thin ones.
+textarea {
+	&::-webkit-scrollbar {
+		height: 8px;
+		width: 8px;
+	}
+
+	&::-webkit-scrollbar-corner,
+	&::-webkit-scrollbar-track {
+		background: transparent;
+	}
+
+	&::-webkit-scrollbar-thumb {
+		background-clip: padding-box;
+		border: 2px solid transparent;
+		border-radius: 4px;
+	}
+}

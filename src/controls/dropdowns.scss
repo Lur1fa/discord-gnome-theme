@@ -19,5 +19,14 @@
 .selectField_vWC4bk {
 	@include controls.button;
 
+	// Focus ring
+	--custom-input-focus-border-color: color-mix(
+		in srgb,
+		var(--accent-bg-color) 50%,
+		transparent
+	);
+
 	align-items: center;
+	// Not centered in centered dialogs, like the channel follow one's
+	text-align: start;
 }
