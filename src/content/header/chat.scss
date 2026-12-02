@@ -82,7 +82,7 @@
 	& > .dmHeaderActivityStatus_z_gUBg,
 	& > .followButton_z_gUBg,
 	.iconWrapper_ybUK7Z,
-	&:has(> .caret_ybUK7Z) [role="button"] {
+	& > .titleWrapper_ybUK7Z:has(~ .caret_ybUK7Z) {
 		display: none;
 	}
 

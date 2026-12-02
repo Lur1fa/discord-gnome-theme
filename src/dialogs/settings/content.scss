@@ -282,10 +282,11 @@
 	}
 }
 
-// System -> Default Keybinds, a custom setting with its own sections and lists
-.container_Gl6U0S
+// System -> Default Keybinds, a custom setting with its own sections and lists.
+// By its anchor, with :has() almost any change in the app restyled all of it.
+.container_Gl6U0S[data-nav-anchor-key="system_default_keybinds_category"]
 	> [aria-hidden="true"]
-	+ .stack_TWWX0S:has(.defaultKeybindGroup_-wlZx4) {
+	+ .stack_TWWX0S {
 	border-radius: 0;
 	box-shadow: none;
 	overflow: visible;

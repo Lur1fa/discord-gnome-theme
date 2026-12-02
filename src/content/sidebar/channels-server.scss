@@ -120,8 +120,10 @@ $-row-icons: (
 	"upcoming-events": "x-office-calendar",
 );
 
+// By the row's focus target before the link, no :has(): with it, each check in
+// the app restyled every icon path.
 @each $id, $icon in $-row-icons {
-	.wrapper_TNyK-N:has(> [id^="#{$id}-"]) .icon_TNyK-N {
+	[id^="#{$id}-"] ~ .link_TNyK-N .icon_TNyK-N {
 		@include util.icon($icon);
 
 		path {
