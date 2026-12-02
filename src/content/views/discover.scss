@@ -74,6 +74,7 @@
 		box-shadow: var(--elevation-low);
 		justify-content: center;
 		padding: var(--spacing) var(--spacing-2x);
+		-webkit-app-region: drag;
 
 		h1 {
 			@extend %heading;
@@ -99,6 +100,11 @@
 	padding-block: var(--spacing);
 	padding-inline-start: var(--spacing);
 	padding-inline-end: var(--chat-header-right-padding);
+	-webkit-app-region: drag;
+
+	:is(a, button, input, [role="button"], [role="tab"], .more_uP9HND) {
+		-webkit-app-region: no-drag;
+	}
 
 	&::after {
 		background: none;
