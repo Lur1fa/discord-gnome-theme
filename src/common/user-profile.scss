@@ -13,8 +13,8 @@
 }
 
 .inner_P1YEjQ {
-	// sidebar
-	border-radius: 0;
+	// The outer's, which it clips its content to
+	border-radius: var(--window_radius);
 	gap: var(--dialog-spacing-x05);
 	padding: 0;
 
@@ -37,6 +37,19 @@
 	// Remove the border for a better banner look
 	box-shadow: var(--elevation-high);
 
+	// Profile themes' frame is the outer's padding, the inner goes inside it
+	&.custom-user-profile-theme.user-profile-popout,
+	&.custom-user-profile-theme.user-profile-embed {
+		--banner-radius: var(--inner-radius) var(--inner-radius) 0 0;
+		--inner-radius: calc(
+			var(--window_radius) - var(--custom-user-profile-theme-padding)
+		);
+
+		.inner_P1YEjQ {
+			border-radius: var(--inner-radius);
+		}
+	}
+
 	&.user-profile-modal-v2 {
 		--banner-radius: var(--window_radius) 0 0 0;
 
@@ -44,6 +57,7 @@
 		-webkit-app-region: no-drag;
 
 		.inner_P1YEjQ {
+			border-radius: inherit;
 			gap: 0;
 		}
 	}
@@ -56,6 +70,10 @@
 		box-shadow: none;
 		margin: -8px;
 		padding: 0;
+
+		.inner_P1YEjQ {
+			border-radius: 0;
+		}
 	}
 }
 
