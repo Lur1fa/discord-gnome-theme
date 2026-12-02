@@ -15,15 +15,17 @@
 	}
 }
 
-// Text areas, e.g. Vencord's Online Themes. The wrapper is the field.
-.wrapper_UcGqzv:has(> .textArea_uI0xjn) {
+// Text areas, e.g. Vencord's Online Themes. The wrapper is the field. By the
+// attribute, the class names differ between Discord versions.
+div:has(> textarea[data-mana-component="text-area"]) {
 	@include controls.text-field;
 
 	overflow: hidden;
 	padding: 0;
 
-	// Vencord's has a border too
-	.textArea_uI0xjn {
+	// Vencord's has a border and a focus background too
+	& > textarea {
+		background: transparent;
 		border: none;
 		padding: 8px 9px;
 

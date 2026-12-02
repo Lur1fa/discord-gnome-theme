@@ -266,6 +266,22 @@
 	}
 }
 
+// Vencord's and Vesktop's pages, one custom setting each. Their wrappers are
+// unset above, which makes them inline, so the shadow showed at the top left.
+.container_Gl6U0S:is(
+		[data-nav-anchor-key^="vencord"],
+		[data-nav-anchor-key^="vesktop"]
+	)
+	> [aria-hidden="true"]
+	+ .stack_TWWX0S {
+	border-radius: 0;
+	box-shadow: none;
+
+	& > :first-child {
+		margin-block-start: 0;
+	}
+}
+
 // System -> Default Keybinds, a custom setting with its own sections and lists
 .container_Gl6U0S
 	> [aria-hidden="true"]
