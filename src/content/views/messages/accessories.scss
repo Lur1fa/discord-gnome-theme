@@ -488,8 +488,7 @@
 
 // The bar is as tall as the theme's buttons, whatever the player's size and
 // grows upwards. Otherwise they stick out, like in the media viewer.
-[data-testid="discord-web-video-player-container"]
-	div:has(> [data-testid="discord-web-video-player-controls"]) {
+.videoFooterCont_hFq1lM {
 	display: flex;
 	flex-direction: column;
 	justify-content: flex-end;
