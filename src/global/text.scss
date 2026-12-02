@@ -12,16 +12,14 @@ html[style*="font-size: 100%"] {
 	font: inherit;
 }
 
-::selection {
+// The root's only, everything else inherits it. On every element, it's the
+// theme's most expensive rule.
+:root::selection {
 	background-color: color-mix(in srgb, var(--view-fg-color) 10%, transparent);
+}
 
-	.app-focused & {
-		background-color: color-mix(
-			in srgb,
-			var(--accent-bg-color) 30%,
-			transparent
-		);
-	}
+:root.app-focused::selection {
+	background-color: color-mix(in srgb, var(--accent-bg-color) 30%, transparent);
 }
 
 [data-text-variant] {
