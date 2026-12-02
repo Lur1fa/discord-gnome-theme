@@ -15,8 +15,8 @@
 	box-shadow: none;
 }
 
-// Floating, e.g. the Members page's "[...] member selected"
-.saveNoticeContainer_UyQMSC .container_aTnRjo {
+// Floating, e.g. the Members page's "[...] member selected" and Server Hub's bar
+:is(.saveNoticeContainer_UyQMSC, .actionBar_8UbsPg) .container_aTnRjo {
 	@include popover.container($padding: null);
 }
 

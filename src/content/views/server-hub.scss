@@ -1,0 +1,61 @@
+@use "controls";
+
+// Draft notice, right before the banner
+.content_QQ_HWZ > :has(+ .header_ESecGU) {
+	@include controls.card;
+}
+
+// Banner
+.header_ESecGU {
+	border: none;
+	border-radius: var(--card_radius);
+	box-shadow: var(--elevation-medium);
+}
+
+// Widget
+.container_dzgIu6 {
+	@include controls.card;
+
+	min-height: unset;
+	padding: 0;
+}
+
+.header_dzgIu6 {
+	border-block-end: 1px solid var(--card-shade-color);
+}
+
+// Edit mode's "+" between widgets
+.insertButton_zj0usA {
+	background-color: var(--accent-bg-color);
+	color: var(--accent-fg-color);
+}
+
+.insertLine_zj0usA {
+	background: linear-gradient(
+		to right,
+		transparent,
+		var(--accent-bg-color),
+		transparent
+	);
+}
+
+// Icons
+.page_QQ_HWZ [aria-label="Settings"] {
+	--icon: icon("settings");
+}
+
+.header_dzgIu6 {
+	// "Remove Widget" or "Remove <name>"
+	[aria-label^="Remove"] {
+		--icon: icon("user-trash");
+	}
+
+	[aria-label="Expand"] {
+		--icon: icon("view-fullscreen");
+	}
+}
+
+.editControls_ESecGU [aria-label="Remove banner"],
+.imageFieldContainer_nBMTYH [aria-label="Remove"] {
+	--icon: icon("user-trash");
+}
