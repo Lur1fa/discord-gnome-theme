@@ -1,4 +1,5 @@
 @use "controls";
+@use "popover";
 @use "util";
 
 .actions_aTnRjo {
@@ -12,6 +13,11 @@
 	border: none;
 	border-radius: 0;
 	box-shadow: none;
+}
+
+// Floating, e.g. the Members page's "[...] member selected"
+.saveNoticeContainer_UyQMSC .container_aTnRjo {
+	@include popover.container($padding: null);
 }
 
 .message_aTnRjo {

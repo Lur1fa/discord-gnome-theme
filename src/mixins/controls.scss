@@ -249,6 +249,7 @@ $toast_fg_color: white;
 
 	background-color: color-mix(in srgb, currentColor 10%, transparent);
 	border-radius: 100%;
+	-webkit-app-region: no-drag;
 }
 
 @mixin radio($radio-group, $item, $icon, $selected) {

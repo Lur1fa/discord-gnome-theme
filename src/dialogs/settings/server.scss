@@ -12,6 +12,13 @@
 // Access -> "How can people join your server?"
 .joinOptionTab_i0EgQh {
 	all: unset;
+
+	// Square tab backgrounds behind the options
+	&:is(:hover, :active),
+	&[aria-selected="true"],
+	&[aria-selected="true"]:is(:hover, :active) {
+		background: none;
+	}
 }
 
 .joinOptionContent_i0EgQh {

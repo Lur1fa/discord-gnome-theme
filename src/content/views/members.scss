@@ -1,0 +1,5 @@
+// Members page, opened from Server Settings
+// Keep the table's scrollbar out of the card's rounded corners
+.horizontalScroller_-blG2T::-webkit-scrollbar-track {
+	margin-inline: var(--radius-md);
+}

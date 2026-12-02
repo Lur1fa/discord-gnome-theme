@@ -56,6 +56,11 @@
 	padding: var(--spacing);
 	-webkit-app-region: drag;
 
+	// e.g. the Members page's tabs
+	:is(a, button, input, [role="button"], [role="radio"], [role="tab"]) {
+		-webkit-app-region: no-drag;
+	}
+
 	&:not(:has(.avatar_z_gUBg)) {
 		flex-direction: column;
 	}
