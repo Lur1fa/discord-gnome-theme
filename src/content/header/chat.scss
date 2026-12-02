@@ -69,6 +69,11 @@
 		margin-inline-end: var(--icon-button-size);
 	}
 
+	// Overflow fade, shows as a strip on the Server Guide
+	&::after {
+		display: none;
+	}
+
 	// 6. Channel news
 	// 7. Thread child channel
 	.caret_ybUK7Z,
