@@ -15,6 +15,11 @@
 	}
 }
 
+// The theme's corners for Discord's input wrappers, the text area's included.
+div {
+	--custom-input-border-radius: var(--button_radius);
+}
+
 // Text areas, e.g. Vencord's Online Themes. Covers its wrapper's background
 // and border, no :has() for the wrapper: with div:has(), almost any change in
 // the app restyled all of it. By the attribute, class names differ between
