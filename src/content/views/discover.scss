@@ -99,11 +99,19 @@
 	block-size: unset;
 	padding-block: var(--spacing);
 	padding-inline-start: var(--spacing);
-	padding-inline-end: var(--chat-header-right-padding);
-	-webkit-app-region: drag;
+	// The title bar has the inbox button here too
+	padding-inline-end: calc(
+		var(--chat-header-right-padding) + var(--icon-button-size) + var(--spacing)
+	);
 
-	:is(a, button, input, [role="button"], [role="tab"], .more_uP9HND) {
-		-webkit-app-region: no-drag;
+	// Not the whole bar, it would cover the title bar's buttons, which come
+	// earlier in the page
+	.container_uP9HND {
+		-webkit-app-region: drag;
+
+		:is(a, button, [role="button"], [role="tab"], .more_uP9HND) {
+			-webkit-app-region: no-drag;
+		}
 	}
 
 	&::after {

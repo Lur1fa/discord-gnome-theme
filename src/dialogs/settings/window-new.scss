@@ -15,6 +15,11 @@
 	padding: var(--titlebar-button-spacing);
 	padding-inline-start: var(--spacing);
 	z-index: 1;
+	-webkit-app-region: drag;
+
+	:is(a, button, [role="button"], [role="link"], .clickable_56C_TT) {
+		-webkit-app-region: no-drag;
+	}
 
 	.breadcrumbsNav_56C_TT {
 		margin: auto;
@@ -70,6 +75,13 @@
 		gap: var(--spacing);
 		padding: var(--spacing);
 		z-index: 1;
+		-webkit-app-region: drag;
+
+		// Search bar as a whole, not just its text
+		& > :nth-child(2),
+		:is(a, button, input, [role="button"], [role="tab"], .item_xyJHva) {
+			-webkit-app-region: no-drag;
+		}
 
 		.item_xyJHva {
 			@include controls.icon-button-with-tooltip(
