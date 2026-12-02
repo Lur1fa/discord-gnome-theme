@@ -1,8 +1,9 @@
 .themeSelection_IhyaN_ {
 	border-radius: 50%;
 
+	// A faint ring, or one that matches the card disappears
 	&.defaultThemeSelection_IhyaN_ {
-		box-shadow: none;
+		box-shadow: 0 0 0 1px color-mix(in srgb, currentColor 20%, transparent);
 	}
 
 	&.selected_IhyaN_ {
@@ -13,5 +14,32 @@
 .themeSelectionContainer_IhyaN_ {
 	.selectionCircle_IhyaN_ {
 		display: none;
+	}
+}
+
+// Activity Privacy -> per-server sharing, all in one row
+.wrapper_Q7s_Rv {
+	margin-block-start: 0;
+
+	// "Server settings ignored when not sharing"
+	.notice_LNt8Yx {
+		margin-block-end: 0;
+	}
+}
+
+// Sticky over the list, so opaque and across the row's padding
+.headerContainer_Q7s_Rv {
+	background: linear-gradient(var(--card-bg-color) 0 0),
+		var(--background-base-low);
+	margin-inline: -16px;
+	padding-inline: 16px;
+}
+
+// "Show N more servers"
+.guildsList_Q7s_Rv [aria-expanded] {
+	--icon: icon("down");
+
+	&[aria-expanded="true"] {
+		--icon: icon("up");
 	}
 }

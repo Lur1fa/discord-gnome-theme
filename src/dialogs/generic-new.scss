@@ -20,6 +20,11 @@
 	}
 }
 
+// Without a body, e.g. "Log Out", whose text is the header's subtitle
+.container_dvN-MP:not(:has(.body_dvN-MP)) .actionBar_dvN-MP {
+	margin-block-start: var(--dialog-spacing);
+}
+
 .actionBarTrailing_dvN-MP {
 	& > div {
 		gap: var(--spacing-2x);

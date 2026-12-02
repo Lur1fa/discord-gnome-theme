@@ -2,8 +2,6 @@
 @use "typography";
 @use "util";
 
-$-including-title: '[style="gap: var(--space-8); padding-top: var(--space-8);"]';
-
 %-card-subheading {
 	border-block-end: 1px solid var(--card-shade-color);
 	color: var(--window-fg-muted);
@@ -12,32 +10,37 @@ $-including-title: '[style="gap: var(--space-8); padding-top: var(--space-8);"]'
 	padding-inline: 16px;
 }
 
+// Rows. Each category is one boxed list: rows only separate themselves, its
+// corners are the list's.
+.baseControlItem_FiiQ6I,
 .baseSettingWrapper_4Z2WJy {
-	@include controls.card-in-container(
-		$first-selector:
-			".stack_TWWX0S[data-direction='vertical'] > .container_Gl6U0S:first-child > &",
-		$last-selector:
-			".stack_TWWX0S[data-direction='vertical'] > .container_Gl6U0S:last-child > &"
-	);
+	@include controls.card;
 
-	justify-content: center;
+	border-block-start: 1px solid var(--card-shade-color);
+	border-radius: 0;
+	box-shadow: none;
 	margin: 0;
 }
 
-.baseControlItem_FiiQ6I {
-	@include controls.card-in-container(
-		$activatable-selector: "&.clickable_FiiQ6I",
-		$first-selector:
-			".stack_TWWX0S[data-direction='vertical'] > .container_Gl6U0S:first-child > &",
-		$last-selector:
-			".stack_TWWX0S[data-direction='vertical'] > .container_Gl6U0S:last-child > &"
-	);
+.baseSettingWrapper_4Z2WJy {
+	justify-content: center;
 
-	margin: 0;
+	// Already a row
+	.baseControlItem_FiiQ6I {
+		background: none;
+		border: none;
+		min-height: 0;
+		padding: 0;
+	}
+}
 
-	&.clickable_FiiQ6I {
-		gap: calc(var(--icon-button-size) + 16px);
-		pointer-events: none;
+.baseControlItem_FiiQ6I.clickable_FiiQ6I {
+	gap: calc(var(--icon-button-size) + 16px);
+	pointer-events: none;
+	transition: var(--backdrop_transition);
+
+	&:hover {
+		background-color: color-mix(in srgb, currentColor 3%, var(--card-bg-color));
 	}
 }
 
@@ -74,75 +77,14 @@ $-including-title: '[style="gap: var(--space-8); padding-top: var(--space-8);"]'
 		margin-block-start: 16px;
 	}
 
-	// todo lol
-	&
-		> .stack_TWWX0S[data-direction="vertical"]:not(
-			[style="gap: var(--space-8); padding: var(--space-0);"]
-		)
-		> & {
-		&:first-child :where(.baseControlItem_FiiQ6I, .baseSettingWrapper_4Z2WJy) {
-			border-radius: var(--card_radius) var(--card_radius) 0 0;
-		}
-
-		&:last-child :where(.baseControlItem_FiiQ6I, .baseSettingWrapper_4Z2WJy) {
-			border: none;
-			border-radius: 0 0 var(--card_radius) var(--card_radius);
-		}
-
-		&:only-child :where(.baseControlItem_FiiQ6I, .baseSettingWrapper_4Z2WJy) {
-			border: none;
-			border-radius: var(--card_radius);
-		}
-	}
-
 	:where(& > .stack_TWWX0S[data-align="center"]) {
 		// see above why the calc
 		padding-block: calc(34px - 16px) 16px;
 	}
 
-	:where(& > .stack_TWWX0S[data-direction="vertical"]) {
-		gap: 0;
-
-		&:empty {
-			display: none;
-		}
-
-		&:where(:not(#{$-including-title})) {
-			@include controls.cards-container;
-		}
-	}
-
-	:where(& > .stack_TWWX0S[data-direction="vertical"]#{$-including-title}) {
-		padding: 0;
-
-		.title_g4KcSq {
-			@extend %-card-subheading;
-			@extend %heading;
-
-			background: var(--card-bg-color);
-		}
-	}
-
 	&[data-nav-anchor-key^="vencord"] > div,
 	&[data-nav-anchor-key^="vesktop"] > div {
 		all: unset;
-	}
-
-	// TODO: IDK if this or the ones above are old or both are intended to be in
-	// use, remove later ?
-	& > fieldset {
-		& > legend {
-			@extend %-card-subheading;
-
-			background: var(--card-bg-color);
-			border-radius: var(--card_radius) var(--card_radius) 0 0;
-			width: 100%;
-		}
-
-		& > .stack_TWWX0S {
-			gap: 0;
-			padding: 0;
-		}
 	}
 
 	[data-text-variant="heading-sm/medium"] {
@@ -151,6 +93,63 @@ $-including-title: '[style="gap: var(--space-8); padding-top: var(--space-8);"]'
 
 	[data-text-variant="heading-xl/medium"] {
 		@extend %heading;
+	}
+}
+
+// A category's settings, after its header
+.container_Gl6U0S > [aria-hidden="true"] + .stack_TWWX0S {
+	@include controls.cards-container;
+
+	gap: 0;
+	overflow: hidden;
+
+	&:empty {
+		display: none;
+	}
+
+	// Its first separator goes under the top edge
+	& > :first-child {
+		margin-block-start: -1px;
+	}
+
+	// Lists, related settings, field sets and expanded "Show more"
+	:is(.container_Gl6U0S, fieldset, .collapsibleContainer_gdjnu7)
+		.stack_TWWX0S[data-direction="vertical"]:not(.baseSettingWrapper_4Z2WJy) {
+		gap: 0;
+		padding: 0;
+	}
+
+	.baseSettingWrapper_4Z2WJy .stack_TWWX0S[data-direction="vertical"] {
+		gap: var(--spacing);
+	}
+
+	:is(.divider_ZaYWLb, .hoverDivider_gdjnu7) {
+		display: none;
+	}
+
+	// Card nodes, like "Default Themes"
+	.card_ldBGOa {
+		border: none;
+		border-radius: 0;
+	}
+
+	:is(.cardHeader_ldBGOa, .cardBody_ldBGOa) {
+		background: none;
+		border: none;
+		gap: 0;
+		padding: 0;
+	}
+
+	// Subheadings, like "Notify me when..." and "Related Settings"
+	fieldset > legend,
+	.title_g4KcSq {
+		@extend %-card-subheading;
+		@extend %heading;
+
+		background: var(--card-bg-color);
+		border-block-end: none;
+		border-block-start: 1px solid var(--card-shade-color);
+		width: 100%;
 	}
 }
 
