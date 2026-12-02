@@ -1,0 +1,13 @@
+// e.g. Account Status's
+.container_0v8Ae1 {
+	// Dismiss button, centered like a banner's
+	& > .iconContainer_0v8Ae1 {
+		align-self: center;
+		height: auto;
+	}
+
+	// Not the group chat call's
+	[aria-label="Dismiss"] {
+		--icon: icon("window-close");
+	}
+}
