@@ -40,3 +40,36 @@
 	padding: 0 var(--spacing);
 	text-align: center;
 }
+
+// Instead of the message box, e.g. "Follow to get this channel's updates in
+// your own server."
+.wrapper_ST_Y69 {
+	@include controls.card;
+
+	// Fit the buttons
+	height: unset;
+	min-height: unset;
+	padding: var(--spacing) 0;
+
+	.buttonContainer_ST_Y69 {
+		gap: var(--spacing);
+		margin-inline-end: var(--spacing);
+	}
+
+	.button_ST_Y69 {
+		margin: 0;
+	}
+
+	// "Join Server", a link otherwise
+	.textButton_nJgowo {
+		@include controls.button;
+
+		align-items: center;
+		background-color: transparent;
+		width: max-content;
+
+		.text_nJgowo {
+			text-decoration: none;
+		}
+	}
+}

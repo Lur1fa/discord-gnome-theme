@@ -15,6 +15,11 @@
 	}
 }
 
+// Hub directory's, its background shows at the field's edges
+.searchContainer_lSEuuI {
+	background: none;
+}
+
 // legacy
 .input_b-mzk1 {
 	@include controls.text-field;
