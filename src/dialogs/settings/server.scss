@@ -36,3 +36,8 @@
 		background-color: transparent;
 	}
 }
+
+// Stickers: 5 slots per row
+.grid_7tmNTL {
+	grid-template-columns: repeat(5, minmax(0, 1fr));
+}
