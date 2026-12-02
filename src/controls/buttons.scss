@@ -87,3 +87,36 @@ $destructive_button_active_color: color-mix(
 .buttonChildrenWrapper_F7qvhY {
 	all: unset;
 }
+
+// "Jump" over messages, in the inbox and search results. Opaque, it covers the
+// message's text.
+.jumpButton_gduzfv,
+.button_N3Anbl {
+	@include controls.button;
+
+	backdrop-filter: none;
+	background-color: color-mix(
+		in srgb,
+		currentColor 10%,
+		var(--popover-bg-color)
+	);
+	box-shadow: var(--elevation-medium);
+	height: auto;
+	padding: 4px 10px;
+
+	&:hover {
+		background-color: color-mix(
+			in srgb,
+			currentColor 15%,
+			var(--popover-bg-color)
+		);
+	}
+
+	&:active {
+		background-color: color-mix(
+			in srgb,
+			currentColor 30%,
+			var(--popover-bg-color)
+		);
+	}
+}
