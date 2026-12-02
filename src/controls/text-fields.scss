@@ -15,24 +15,22 @@
 	}
 }
 
-// Text areas, e.g. Vencord's Online Themes. The wrapper is the field. By the
-// attribute, the class names differ between Discord versions.
-div:has(> textarea[data-mana-component="text-area"]) {
+// Text areas, e.g. Vencord's Online Themes. Covers its wrapper's background
+// and border, no :has() for the wrapper: with div:has(), almost any change in
+// the app restyled all of it. By the attribute, class names differ between
+// Discord versions.
+textarea[data-mana-component="text-area"] {
+	$-bg: color-mix(in srgb, currentColor 10%, var(--window-bg-color));
+
 	@include controls.text-field;
 
-	overflow: hidden;
-	padding: 0;
+	// The wrapper's inner corners, its border under the shadow
+	border-radius: calc(var(--custom-input-border-radius, 8px) - 1px);
+	box-shadow: 0 0 0 1px $-bg;
 
-	// Vencord's has a border and a focus background too
-	& > textarea {
-		background: transparent;
-		border: none;
-		padding: 8px 9px;
-
-		// Keep the scrollbars out of the rounded corners
-		&::-webkit-scrollbar-track {
-			margin: var(--button_radius);
-		}
+	// Keep the scrollbars out of the rounded corners
+	&::-webkit-scrollbar-track {
+		margin: var(--button_radius);
 	}
 }
 
