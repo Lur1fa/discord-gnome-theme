@@ -13,3 +13,19 @@
 .joinOptionTab_i0EgQh {
 	all: unset;
 }
+
+.joinOptionContent_i0EgQh {
+	@include controls.button-basic-raised;
+
+	background-color: transparent;
+	border: none;
+	border-radius: var(--button_radius);
+
+	&.active_i0EgQh {
+		@include controls.button-selected;
+	}
+
+	&.uninteractive_i0EgQh {
+		background-color: transparent;
+	}
+}

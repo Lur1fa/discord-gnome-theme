@@ -21,7 +21,9 @@
 [role="tablist"][aria-orientation="vertical"] {
 	padding: var(--menu_margin) 0;
 
-	[role="tab"] {
+	// Also actions like "App Directory" and "Delete Server"
+	[role="tab"],
+	& > [role="button"] {
 		@include controls.tab-vertical($selected-sel: "&[aria-selected='true']");
 	}
 }

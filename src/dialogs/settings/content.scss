@@ -168,7 +168,11 @@ $-including-title: '[style="gap: var(--space-8); padding-top: var(--space-8);"]'
 
 // for banner
 .contentRegion_jnk11m
-	> :is(.contentRegionScroller_jnk11m, .customColumn_jnk11m) {
+	> :is(
+		.contentRegionScroller_jnk11m,
+		.customColumn_jnk11m,
+		div:has(> .noticeRegion_jnk11m)
+	) {
 	width: 100%;
 }
 
@@ -185,7 +189,7 @@ $-including-title: '[style="gap: var(--space-8); padding-top: var(--space-8);"]'
 		margin: var(--menu_margin);
 	}
 
-	[role="tab"] {
+	:is([role="tab"], [role="button"]) {
 		align-items: center;
 		display: flex;
 
@@ -197,9 +201,34 @@ $-including-title: '[style="gap: var(--space-8); padding-top: var(--space-8);"]'
 			margin-inline-end: 12px;
 		}
 
+		&.destructive_6zZYhF {
+			color: var(--destructive-color);
+		}
+
 		svg {
 			display: none;
 		}
+
+		// Opens elsewhere, e.g. "App Directory"
+		svg:is(.linkIcon_90L87x, .linkIcon__aJirP) {
+			@include util.icon("external-link");
+
+			display: block;
+
+			path {
+				display: none;
+			}
+		}
+	}
+
+	:is(.leadingIconRow_QdesSd, .leadingIconBody_QdesSd) {
+		display: flex;
+		flex: 1;
+		min-width: 0;
+	}
+
+	.leadingIconLabel_QdesSd {
+		flex: 1;
 	}
 }
 

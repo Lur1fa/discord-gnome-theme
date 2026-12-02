@@ -75,10 +75,13 @@
 	#boost_perks-tab > main > h2,
 	// Emoji
 	.emojiSettings_XTvD56 > .stack_TWWX0S > .stack_TWWX0S > h2:first-child,
+	// Stickers, Soundboard
+	.contentColumn_jnk11m > .stack_TWWX0S > h2:first-child,
 	// Members
 	.header_mg3aTC > h2,
 	// Roles
 	[aria-hidden="true"][style="height: 60px;"] + div > h2,
+	.customContent_jnk11m > .section_hF04I1 > h2:first-child,
 	// Invites
 	.header_k0kUi1,
 	// Access
@@ -100,6 +103,11 @@
 	.header_k0kUi1 {
 		padding: 0;
 	}
+}
+
+// Members tab: its tabs end up under the headerbar's drag area
+.contentRegion_jnk11m [role="tablist"] {
+	-webkit-app-region: no-drag;
 }
 
 .keybind_e76OBR {
