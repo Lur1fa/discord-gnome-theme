@@ -2,7 +2,11 @@
 	--app-border-size: 0px;
 	--titlebar-button-size: 24px;
 	--titlebar-button-spacing: 12px;
-	--titlebar-right-spacing: 0px;
+	// The headers already leave room for the close button
+	--titlebar-right-spacing: calc(
+		(var(--titlebar-button-size) + var(--titlebar-button-spacing)) *
+			(var(--titlebar-buttons-count) - 1)
+	);
 
 	/* on/off - flex/none */
 	--titlebar-close-button: flex;

@@ -47,6 +47,18 @@ If you'd like to configure it, put [gnome.theme.css][css-main] in `~/.config/ves
 
 In the theme's [CSS file][css-main] set `--option-accent-color` to one of: blue, teal, green, yellow, orange, red, pink, purple, slate.
 
+### Window controls
+
+Only the close button is shown by default. To match GNOME's titlebar buttons (Tweaks > Windows > Titlebar Buttons), set these in the theme's [CSS file][css-main]:
+
+```css
+--titlebar-minimize-button: flex;
+--titlebar-maximize-button: flex;
+--titlebar-buttons-count: 3;
+```
+
+The theme cannot read GNOME's setting itself.
+
 ### Nitro themes
 
 <picture>
