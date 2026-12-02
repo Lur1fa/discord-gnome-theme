@@ -486,9 +486,32 @@
 	--custom-dvp-track-glow: none;
 }
 
+// The bar is as tall as the theme's buttons, whatever the player's size and
+// grows upwards. Otherwise they stick out, like in the media viewer.
+[data-testid="discord-web-video-player-container"]
+	div:has(> [data-testid="discord-web-video-player-controls"]) {
+	display: flex;
+	flex-direction: column;
+	justify-content: flex-end;
+}
+
+// Centered, the theme's sliders are at the top of their box
+[data-testid="discord-web-video-player-volume-slider"] {
+	.bar_p3RiOL {
+		inset-block-start: calc(50% - 2px);
+	}
+
+	.grabber_p3RiOL {
+		inset-block-start: calc(50% - 10px);
+	}
+}
+
 [data-testid="discord-web-video-player-controls"] {
+	height: auto;
+
 	// The bar, an OSD toolbar
 	& > div {
+		height: auto;
 		padding: 2px;
 	}
 
