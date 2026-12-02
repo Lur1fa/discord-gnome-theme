@@ -20,7 +20,8 @@
 }
 
 .channelHeader_8ZcKCk {
-	background: none;
+	// Sticky, so opaque even with a translucent card color
+	background: linear-gradient(var(--card-bg-color) 0 0), var(--dialog-bg-color);
 	border-block-end: 1px solid var(--card-shade-color);
 	gap: var(--spacing);
 	padding: 10px 16px;
