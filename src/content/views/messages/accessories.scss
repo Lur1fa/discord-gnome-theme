@@ -457,6 +457,114 @@
 	}
 }
 
+// New video player, themed through its own variables
+[data-testid="discord-web-video-player-container"][data-fullscreen] {
+	// Only the volume knob's ring
+	--custom-dvp-accent: white;
+	--custom-dvp-buffer: color-mix(in srgb, white 30%, transparent);
+	--custom-dvp-button-radius: 999px;
+	--custom-dvp-fill: var(--accent-bg-color);
+	--custom-dvp-glow: none;
+	--custom-dvp-hover-bg: color-mix(in srgb, white 15%, transparent);
+	--custom-dvp-playhead-bg: white;
+	--custom-dvp-playhead-border-width: 0px;
+	--custom-dvp-playhead-shadow: 0 0 0 1px rgb(0 0 6 / 10%),
+		0 2px 4px rgb(0 0 6 / 20%);
+	--custom-dvp-popout-bg: var(--popover-bg-color);
+	--custom-dvp-preview-border: transparent;
+	--custom-dvp-row-bg: #{controls.$osd_bg_color};
+	--custom-dvp-row-blur: 0px;
+	--custom-dvp-row-radius: 999px;
+	--custom-dvp-sheen-content: none;
+	--custom-dvp-slider-fill: var(--accent-bg-color);
+	--custom-dvp-slider-ring: transparent;
+	--custom-dvp-slider-track: color-mix(in srgb, white 20%, transparent);
+	--custom-dvp-speed-badge-bg: var(--accent-bg-color);
+	--custom-dvp-speed-badge-ink: var(--accent-fg-color);
+	--custom-dvp-speed-bg: color-mix(in srgb, white 15%, transparent);
+	--custom-dvp-track: color-mix(in srgb, white 20%, transparent);
+	--custom-dvp-track-glow: none;
+}
+
+[data-testid="discord-web-video-player-controls"] {
+	// The bar, an OSD toolbar
+	& > div {
+		padding: 2px;
+	}
+
+	// Round buttons, all with the same hover
+	[role="button"][data-testid] {
+		height: var(--icon-button-size);
+		min-width: var(--icon-button-size);
+
+		&:hover {
+			background: var(--custom-dvp-hover-bg);
+		}
+
+		&:active {
+			background: color-mix(in srgb, white 30%, transparent);
+		}
+	}
+
+	[data-testid$="-play-pause-btn"] {
+		@include -media-button($osd: true, $name: "play");
+
+		&[aria-label="Pause"] {
+			--icon: icon("pause");
+		}
+
+		&[aria-label="Play again"] {
+			--icon: icon("arrow-circular-top-right");
+		}
+	}
+
+	[data-testid$="-seek-backward-btn"] {
+		@include -media-button($osd: true, $name: "skip-backwards-10");
+	}
+
+	[data-testid$="-seek-forward-btn"] {
+		@include -media-button($osd: true, $name: "skip-forward-10");
+	}
+
+	[data-testid$="-playback-speed-btn"] {
+		@include -media-button($osd: true, $name: "speedometer3");
+
+		// Not at normal speed
+		&[data-active="true"] {
+			background-color: var(--custom-dvp-speed-bg);
+		}
+
+		// Keep the speed badge, like "1.5x"
+		& > * {
+			display: flex;
+		}
+
+		svg {
+			visibility: hidden;
+		}
+	}
+
+	[data-testid$="-volume-btn"] {
+		@include -media-button($osd: true, $name: "speaker-3");
+
+		&[aria-label="Unmute"] {
+			--icon: icon("speaker-0");
+		}
+	}
+
+	[data-testid$="-fullscreen-btn"] {
+		@include -media-button($osd: true, $name: "view-fullscreen");
+
+		[data-fullscreen="true"] & {
+			--icon: icon("view-restore");
+		}
+	}
+
+	[data-testid$="-download-btn"] {
+		@include -media-button($osd: true, $name: "folder-download");
+	}
+}
+
 .wrapperAudio_FJ99sr {
 	@include controls.card;
 
