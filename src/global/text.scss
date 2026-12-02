@@ -29,7 +29,8 @@ html[style*="font-size: 100%"] {
 }
 
 :where([data-text-variant^="heading-lg"]),
-:where([data-text-variant^="heading-x"]) {
+:where([data-text-variant^="heading-xl"]),
+:where([data-text-variant^="heading-xxl"]) {
 	@extend %title-2;
 }
 
@@ -39,6 +40,10 @@ html[style*="font-size: 100%"] {
 
 :where([data-text-variant^="heading-sm"]) {
 	@extend %title-4;
+}
+
+:where([data-text-variant^="heading-xs"]) {
+	@extend %heading;
 }
 
 :where([data-text-variant^="body-sm"]),

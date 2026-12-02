@@ -1,0 +1,11 @@
+@use "typography";
+
+// Member list activity popout's "<User> played", one line of one size
+.popoutUsernames_R0WNX5 {
+	@extend %caption;
+}
+
+.popoutUsername_R0WNX5 {
+	color: var(--window-fg-color);
+	font-weight: bold;
+}

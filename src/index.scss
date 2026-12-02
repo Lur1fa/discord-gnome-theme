@@ -67,6 +67,7 @@
 @use "dialogs/settings/window" as *;
 @use "dialogs/settings/window-new" as *;
 
+@use "popovers/activity" as *;
 @use "popovers/autocomplete" as *;
 @use "popovers/dropdown" as *;
 @use "popovers/expression-picker" as *;
