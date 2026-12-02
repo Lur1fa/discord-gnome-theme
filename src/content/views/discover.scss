@@ -104,8 +104,7 @@
 		var(--chat-header-right-padding) + var(--icon-button-size) + var(--spacing)
 	);
 
-	// Not the whole bar, it would cover the title bar's buttons, which come
-	// earlier in the page
+	// Not the whole bar
 	.container_uP9HND {
 		-webkit-app-region: drag;
 
