@@ -25,6 +25,18 @@
 	margin-block-start: var(--dialog-spacing);
 }
 
+// e.g. Edit Image's "Reset", a link otherwise
+.actionBarLeading_dvN-MP .textButton_nJgowo {
+	@include controls.button;
+
+	align-items: center;
+	background-color: transparent;
+	border-radius: 12px;
+	height: 44px;
+	padding-inline: 16px;
+	width: max-content;
+}
+
 .actionBarTrailing_dvN-MP {
 	& > div {
 		gap: var(--spacing-2x);

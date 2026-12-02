@@ -1,0 +1,12 @@
+@use "controls";
+
+// Zoom slider and rotate button
+.toolsContainer_tvT5v- {
+	margin: 0;
+	// Keeps the slider centered
+	padding-inline-start: var(--icon-button-size);
+}
+
+.rotateButton_tvT5v- {
+	@include controls.icon-button("object-rotate-right");
+}

@@ -55,6 +55,7 @@
 @use "content/views/messages/content" as *;
 @use "content/views/messages/form" as *;
 
+@use "dialogs/edit-image" as *;
 @use "dialogs/generic" as *;
 @use "dialogs/generic-new" as *;
 @use "dialogs/image-carousel" as *;
