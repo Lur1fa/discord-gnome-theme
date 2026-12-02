@@ -3,10 +3,15 @@
 @use "util";
 
 .vc-addon-card {
+	// Of the cards, required plugins' have tooltip elements after them
 	@include controls.card-in-container(
-		$first-selector: "&:first-child",
-		$last-selector: "&:last-child"
+		$first-selector: "&:nth-child(1 of .vc-addon-card)",
+		$last-selector: "&:nth-last-child(1 of .vc-addon-card)"
 	);
+
+	&:nth-child(1 of .vc-addon-card):nth-last-child(1 of .vc-addon-card) {
+		border-radius: var(--card_radius);
+	}
 
 	&.vc-addon-card-disabled {
 		opacity: 1;
