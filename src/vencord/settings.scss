@@ -145,10 +145,48 @@
 	margin-block-end: 34px;
 }
 
+// Each item is a row, like in Discord's settings
 .vcd-settings-category-content {
 	@include controls.cards-container;
 
 	gap: 0;
+	overflow: hidden;
+
+	& > * {
+		background-color: var(--card-bg-color);
+		border: none;
+		border-block-start: 1px solid var(--card-shade-color);
+		border-radius: 0;
+		box-shadow: none;
+		margin: 0;
+	}
+
+	// Its first separator goes under the top edge
+	& > :first-child {
+		margin-block-start: -1px;
+	}
+
+	& > :not(.vc-form-switch-wrapper, button) {
+		padding: 10px 16px;
+	}
+
+	// "Customize App Assets" etc., rows that open something
+	& > button {
+		--icon: icon("right");
+
+		@include controls.card-button-pseudo;
+
+		align-items: center;
+		color: var(--card-fg-color);
+		display: flex;
+		font-weight: normal;
+		height: auto;
+		justify-content: start;
+		min-height: calc(var(--icon-button-size) + 10px * 2);
+		padding: 10px 16px;
+		text-align: start;
+		width: 100%;
+	}
 }
 
 .vcd-settings-category-title {

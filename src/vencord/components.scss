@@ -68,14 +68,23 @@
 	justify-content: start;
 }
 
+// Consecutive ones are one list, a lone one a card
 .vc-form-switch-wrapper {
-	@include controls.card-in-container(
-		$first-selector: "&:first-child",
-		$last-selector: "&:last-child"
-	);
+	@include controls.card;
 
 	display: flex;
 	margin: 0;
+
+	&:has(+ .vc-form-switch-wrapper) {
+		border-end-end-radius: 0;
+		border-end-start-radius: 0;
+	}
+
+	& + & {
+		border-block-start: 1px solid var(--card-shade-color);
+		border-start-end-radius: 0;
+		border-start-start-radius: 0;
+	}
 }
 
 .vc-h4,

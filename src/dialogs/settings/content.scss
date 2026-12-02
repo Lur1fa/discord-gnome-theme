@@ -112,15 +112,15 @@
 		margin-block-start: -1px;
 	}
 
-	// Lists, related settings, field sets and expanded "Show more"
-	:is(.container_Gl6U0S, fieldset, .collapsibleContainer_gdjnu7)
+	// Lists, related settings, field sets and expanded "Show more", not the
+	// insides of custom settings
+	.container_Gl6U0S
+		> .stack_TWWX0S[data-direction="vertical"]:not(.baseSettingWrapper_4Z2WJy),
+	.container_Gl6U0S > fieldset > .stack_TWWX0S,
+	.collapsibleContainer_gdjnu7
 		.stack_TWWX0S[data-direction="vertical"]:not(.baseSettingWrapper_4Z2WJy) {
 		gap: 0;
 		padding: 0;
-	}
-
-	.baseSettingWrapper_4Z2WJy .stack_TWWX0S[data-direction="vertical"] {
-		gap: var(--spacing);
 	}
 
 	:is(.divider_ZaYWLb, .hoverDivider_gdjnu7) {
@@ -140,8 +140,18 @@
 		padding: 0;
 	}
 
+	// Category notices, like Account Status's
+	.noticeWrapper_Vg2yW0 {
+		margin: 0;
+
+		& > * {
+			border: none;
+			border-radius: 0;
+		}
+	}
+
 	// Subheadings, like "Notify me when..." and "Related Settings"
-	fieldset > legend,
+	.container_Gl6U0S > fieldset > legend,
 	.title_g4KcSq {
 		@extend %-card-subheading;
 		@extend %heading;
@@ -253,5 +263,47 @@
 
 		color: var(--window-fg-color);
 		text-transform: unset;
+	}
+}
+
+// System -> Default Keybinds, a custom setting with its own sections and lists
+.container_Gl6U0S
+	> [aria-hidden="true"]
+	+ .stack_TWWX0S:has(.defaultKeybindGroup_-wlZx4) {
+	border-radius: 0;
+	box-shadow: none;
+	overflow: visible;
+
+	& > :first-child {
+		margin-block-start: 0;
+	}
+
+	.baseSettingWrapper_4Z2WJy {
+		background: none;
+		border: none;
+		padding: 0;
+	}
+}
+
+.legend_UGw2wN {
+	@extend %heading;
+}
+
+.defaultKeybindGroup_-wlZx4 {
+	@include controls.cards-container;
+
+	background-color: var(--card-bg-color);
+	border: none;
+	gap: 0;
+	overflow: hidden;
+	padding: 0;
+}
+
+.defaultKeybind_-wlZx4 {
+	min-height: calc(var(--icon-button-size) + 10px * 2);
+	padding: 10px 16px;
+
+	&:not(:first-child) {
+		border-block-start: 1px solid var(--card-shade-color);
 	}
 }
