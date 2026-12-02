@@ -139,6 +139,8 @@
 	@include controls.cards-container;
 
 	gap: 0;
+	// One row per theme, like plugins
+	grid-template-columns: 1fr;
 }
 
 .vcd-settings-category {
