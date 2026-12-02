@@ -15,18 +15,19 @@
 
 // VC is permanently dark themed, so do the same for titlebar.
 //
+// Not with :has() on .base_pog62O, which made every change anywhere in the app
+// restyle all of it. The headers are inside the call's wrapper.
+//
 // prettier-ignore
-.base_pog62O:has(
-	> .content_pog62O
+.wrapper_hbKzX7 .container_ybUK7Z,
+.bar_3zSH5d:has(
+	~ .content_pog62O
 	> .page_pog62O
 	> div
 	> .chat_z_gUBg
 	> .wrapper_hbKzX7
 ) {
-	& > .bar_3zSH5d,
-	.container_ybUK7Z{
-		@extend %-dark-headerbar;
-	}
+	@extend %-dark-headerbar;
 }
 
 // popout
