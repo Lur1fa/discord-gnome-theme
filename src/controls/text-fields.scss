@@ -15,6 +15,25 @@
 	}
 }
 
+// Text areas, e.g. Vencord's Online Themes. The wrapper is the field.
+.wrapper_UcGqzv:has(> .textArea_uI0xjn) {
+	@include controls.text-field;
+
+	overflow: hidden;
+	padding: 0;
+
+	// Vencord's has a border too
+	.textArea_uI0xjn {
+		border: none;
+		padding: 8px 9px;
+
+		// Keep the scrollbars out of the rounded corners
+		&::-webkit-scrollbar-track {
+			margin: var(--button_radius);
+		}
+	}
+}
+
 // Hub directory's, its background shows at the field's edges
 .searchContainer_lSEuuI {
 	background: none;
