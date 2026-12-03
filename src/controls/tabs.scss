@@ -11,8 +11,9 @@
 		display: none;
 	}
 
-	// Counters, like Channels & Roles' "Browse Channels N"
-	& > .base_lMvXrQ {
+	// Counters, like Channels & Roles' "Browse Channels N". Inside the label's
+	// element in Discord's tab bars.
+	.base_lMvXrQ {
 		display: inline-flex;
 		margin-inline-start: var(--spacing);
 		vertical-align: middle;
