@@ -147,6 +147,12 @@
 		.container_0v8Ae1 {
 			border: none;
 			border-radius: 0;
+			padding: 10px 16px;
+
+			// Dismiss button
+			& > .iconContainer_0v8Ae1 {
+				margin-inline-end: 16px;
+			}
 		}
 	}
 
