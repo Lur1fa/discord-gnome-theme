@@ -29,6 +29,11 @@
 		position: unset;
 	}
 
+	// Reports' header, only their description: within the padding
+	.header__KoJTP.header_5tvYxx {
+		padding-inline: var(--dialog-spacing);
+	}
+
 	:where(.content__KoJTP) {
 		padding: var(--dialog-spacing);
 		padding-block-start: var(--dialog-spacing-x05);
@@ -55,4 +60,14 @@
 	&:has(.content_zfTdyr) {
 		min-height: unset;
 	}
+}
+
+// Reports, like Report Server: title and description centred like the other
+// dialogs'
+.headerRow_5tvYxx {
+	justify-content: center;
+}
+
+.headerContainer_vjZEv2 {
+	text-align: center;
 }

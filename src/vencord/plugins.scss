@@ -12,6 +12,36 @@
 	border-radius: 999px;
 }
 
+// PermissionsViewer, allowed and denied in its permission list
+.vc-permviewer-modal-perms-item-icon {
+	align-items: center;
+	border: none;
+	display: flex;
+	justify-content: center;
+
+	svg {
+		height: var(--icon-size);
+		width: var(--icon-size);
+	}
+
+	// check-plain, scaled to the icon's 24px grid
+	path[fill="var(--status-positive)"] {
+		d: path(
+			"m 20.631 6.984 c 0.264 -0.299 0.393 -0.691 0.369 -1.084 c -0.029 -0.398 -0.211 -0.768 -0.51 -1.031 c -0.299 -0.264 -0.691 -0.398 -1.09 -0.369 c -0.398 0.023 -0.768 0.211 -1.031 0.51 l -9.445 10.793 l -3.363 -3.369 c -0.586 -0.586 -1.535 -0.586 -2.121 0 c -0.281 0.281 -0.439 0.668 -0.439 1.066 s 0.158 0.779 0.439 1.061 l 4.5 4.5 c 0.293 0.293 0.697 0.451 1.113 0.439 c 0.416 -0.018 0.803 -0.199 1.078 -0.516 z"
+		);
+		fill: var(--success-color);
+	}
+
+	// cross, from GNOME's icon development kit
+	path[fill="var(--status-danger)"] {
+		d: path("M 4.5 19.5 L 19.5 4.5 M 4.5 4.5 L 19.5 19.5");
+		fill: none;
+		stroke: var(--error-color);
+		stroke-linecap: round;
+		stroke-width: 3px;
+	}
+}
+
 // PreviewMessage
 // Undo the plugin's inline offsets on its button and on its (eye) icon in the
 // settings, which misalign them with the other ones
