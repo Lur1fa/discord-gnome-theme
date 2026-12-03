@@ -124,9 +124,9 @@
 	--accent-color: var(--window-fg-color);
 }
 
-// is it really useful ?
-.streamQualityIndicator__be5Bx {
-	display: none;
+// Stream tiles' quality, before the LIVE badge, an OSD like the player's bar
+.streamQualityIndicator__be5Bx > :not(.liveIndicator__be5Bx) .base_lMvXrQ {
+	background-color: controls.$osd_bg_color;
 }
 
 // the *actual* volume button

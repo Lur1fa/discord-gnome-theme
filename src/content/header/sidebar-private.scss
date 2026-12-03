@@ -21,8 +21,22 @@
 	}
 }
 
+// "Direct Messages", like the server channel list's category headers
 .privateChannelsHeaderContainer_Bce46W {
-	display: none;
+	&:not(:hover) {
+		color: var(--window-fg-muted);
+	}
+
+	// More and Create Message
+	.privateChannelRecipientsInviteButtonIconContainer_Bce46W {
+		@include controls.icon-button("plus", 24px);
+
+		color: inherit;
+
+		&.moreButton_Bce46W {
+			--icon: icon("menu");
+		}
+	}
 }
 
 .searchBar_u88IQl {

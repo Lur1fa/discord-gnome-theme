@@ -113,7 +113,7 @@
 		&::after {
 			content: "";
 			height: var(--icon-button-size);
-			inset-block-start: 10px;
+			inset-block-start: calc(50% - var(--icon-button-size) / 2);
 			inset-inline-end: 16px;
 			position: absolute;
 			width: var(--icon-button-size);
@@ -162,14 +162,14 @@
 		gap: 0;
 	}
 
+	// Details, like the account's age or counts
 	.metadata_O2KI4e {
-		display: none;
+		@extend %caption;
 	}
 
+	// The account name, a link to it like the button
 	.platformUrlAnchor_O2KI4e {
 		color: var(--card-fg-color);
-		pointer-events: none;
-		text-decoration: none;
 	}
 
 	.linkIcon_O2KI4e {

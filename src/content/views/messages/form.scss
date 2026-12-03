@@ -1,10 +1,6 @@
 @use "controls";
 @use "typography";
 
-[aria-label="Open sticker picker"] {
-	display: none;
-}
-
 .channelAttachmentArea_iH8bsl {
 	@include controls.cards-container;
 

@@ -53,7 +53,14 @@ $-label-indent: calc(var(--spacing) + #{popover.$icon-size} - 2px);
 .item_M3qk4j {
 	@include popover.entry($hover: "&.focused_M3qk4j");
 
+	// Taller with a subtext
+	height: auto;
+	padding-block: 4px;
 	position: relative;
+
+	&.labelContainer_M3qk4j {
+		min-height: 32px;
+	}
 
 	&:not(.colorDanger_M3qk4j):active {
 		color: var(--popover-fg-color);
@@ -97,6 +104,13 @@ $-label-indent: calc(var(--spacing) + #{popover.$icon-size} - 2px);
 		color: inherit;
 		font: inherit;
 	}
+
+	// Second line, like "Muted until ..." or the current notification level
+	.subtext_M3qk4j {
+		color: var(--window-fg-muted);
+		font-size: 0.82rem;
+		margin: 0;
+	}
 }
 
 .labelContainer_M3qk4j {
@@ -132,11 +146,6 @@ $-label-indent: calc(var(--spacing) + #{popover.$icon-size} - 2px);
 
 .separator_M3qk4j {
 	margin: var(--menu_margin) 0;
-}
-
-// Always useless
-.subtext_M3qk4j {
-	display: none;
 }
 
 // Reactions

@@ -83,8 +83,6 @@
 	}
 }
 
-// "Browse channels", since it's fucking useless
-li:has(> .wrapper_TNyK-N > [id^="channels-"]),
 .sectionDivider_ysO7Gy,
 .sectionDivider_ysO7Gy + [style="height: 12px;"] {
 	display: none;
@@ -115,9 +113,11 @@ li:has(> .wrapper_TNyK-N > [id^="channels-"]),
 }
 
 $-row-icons: (
+	// Browse Channels
+	"channels": "view-list",
 	"home-tab": "info-outline",
 	"members": "org.gnome.Settings-users",
-	"upcoming-events": "x-office-calendar",
+	"upcoming-events": "x-office-calendar"
 );
 
 // By the row's focus target before the link, no :has(): with it, each check in

@@ -69,6 +69,19 @@
 		margin-inline-end: var(--icon-button-size);
 	}
 
+	// DMs' activity, like "Playing ...", after the name
+	& > .dmHeaderActivityStatus_z_gUBg {
+		flex: 0 1 auto;
+	}
+
+	.dmHeaderActivityStatusClickable_z_gUBg {
+		@include controls.button-basic-raised;
+
+		background-color: transparent;
+		border-radius: var(--button_radius);
+		-webkit-app-region: no-drag;
+	}
+
 	// Overflow fade, shows as a strip on the Server Guide
 	&::after {
 		display: none;
@@ -79,7 +92,6 @@
 	.caret_ybUK7Z,
 	.dot_ybUK7Z,
 	& > :empty,
-	& > .dmHeaderActivityStatus_z_gUBg,
 	& > .followButton_z_gUBg,
 	.iconWrapper_ybUK7Z,
 	& > .titleWrapper_ybUK7Z:has(~ .caret_ybUK7Z) {
