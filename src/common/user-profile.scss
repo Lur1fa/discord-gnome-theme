@@ -60,6 +60,19 @@
 			border-radius: inherit;
 			gap: 0;
 		}
+
+		// "Private Profile" banner
+		&.isPrivate_P1YEjQ {
+			--banner-radius: 0;
+
+			.inner_P1YEjQ {
+				padding-block-start: var(--custom-modal-v2-private-banner-height, 48px);
+			}
+
+			.profile_s3DB6Y {
+				border-start-start-radius: 0;
+			}
+		}
 	}
 
 	&.user-profile-sidebar {

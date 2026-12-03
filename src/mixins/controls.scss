@@ -57,7 +57,6 @@ $toast_fg_color: white;
 		font: inherit;
 	}
 
-	// Not :where(& svg), which is tried on every element
 	svg:where(& *) {
 		display: none;
 	}
