@@ -1,0 +1,52 @@
+@use "controls";
+@use "typography";
+
+// Channels & Roles, a server's onboarding page
+
+// Customize: questions as cards, their options as raised buttons
+.prompt_pHGfKY {
+	@include controls.card;
+
+	padding: 16px;
+}
+
+.optionButtonWrapper_87WSWY {
+	@include controls.button-basic-raised;
+
+	border: none;
+	border-radius: var(--card_radius);
+
+	// Like a checked toggle button
+	&.selected_87WSWY {
+		background-color: color-mix(in srgb, currentColor 30%, transparent);
+
+		&:hover {
+			background-color: color-mix(in srgb, currentColor 35%, transparent);
+		}
+	}
+}
+
+// Check and member count, on the accent colour
+.checkIcon_87WSWY,
+.memberCount_87WSWY {
+	background-color: var(--accent-bg-color);
+	color: var(--accent-fg-color);
+}
+
+// Browse Channels: each category a boxed list
+.categoryText_kU9idL {
+	@extend %heading;
+}
+
+.channelRow_kU9idL {
+	@include controls.card-in-container(
+		$activatable-selector: "&:not(.disabled_kU9idL)",
+		$first-selector: "&.firstChannel_kU9idL",
+		$last-selector: "&.lastChannel_kU9idL"
+	);
+
+	// Alone in its category
+	&.firstChannel_kU9idL.lastChannel_kU9idL {
+		border-radius: var(--card_radius);
+	}
+}
