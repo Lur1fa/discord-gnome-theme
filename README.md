@@ -1,7 +1,7 @@
 # Discord GNOME Theme
 
 > [!NOTE]
-> This is a fork of [ricewind012/discord-gnome-theme](https://github.com/ricewind012/discord-gnome-theme) that fixes bugs with current versions of Discord and Vencord. The theme itself is ricewind's work; see the [changes from upstream](https://github.com/ricewind012/discord-gnome-theme/compare/master...Lur1fa:discord-gnome-theme:master).
+> This is a fork of [ricewind012/discord-gnome-theme](https://github.com/ricewind012/discord-gnome-theme) that fixes bugs and performance issues with current versions of Discord and Vencord and brings back some Discord features the original hides. The theme itself is ricewind's work; see the [changes from upstream](https://github.com/ricewind012/discord-gnome-theme/compare/master...Lur1fa:discord-gnome-theme:master).
 
 A GNOME theme for Discord, following the Adwaita style & GNOME Human Interface Guidelines (with whatever the Discord CSS lets me do).
 
@@ -91,6 +91,25 @@ Only the close button is shown by default. To match GNOME's titlebar buttons (Tw
 Settings used for the screenshot were: radius - 100, brightness - 1.00.
 
 <br clear="right" />
+
+## Performance
+
+The theme adds its CSS on top of Discord's, so Chromium has more rules to check when it restyles the window. Measured in Chromium, on a test page of about 17,000 elements with all of Discord's CSS:
+
+|                                                             | Discord alone | With the theme |
+| ----------------------------------------------------------- | ------------- | -------------- |
+| Restyling the whole window                                  | ~40 ms        | ~55 ms         |
+| Elements restyled per change (typing, new message, tooltip) | 0-22          | 0-24           |
+
+The whole window only restyles on rare changes, like the theme or the text size. Everyday changes restyle about as few elements as Discord alone, so the theme shouldn't make Discord feel slower.
+
+If it does, record a few seconds in the developer tools (Ctrl+Shift+I) > Performance, with "Enable CSS selector stats" ticked and attach the trace to an issue.
+
+When adding rules:
+
+- Select by class. Rules ending in `*`, a bare pseudo-class like `:first-child`, or `:where()`/`:is()` of those are checked on every element.
+- Keep `:has()` narrow. Its subject needs a class (not `div:has()` or `li:has()`) and what follows it needs a class, attribute or tag (not `> :first-child`), or a single change can restyle the whole window.
+- Measure: compare a trace with and without the change.
 
 ## Unsupported list
 
