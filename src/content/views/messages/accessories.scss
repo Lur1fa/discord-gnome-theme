@@ -577,6 +577,8 @@
 	[data-testid$="-fullscreen-btn"] {
 		@include -media-button($osd: true, $name: "view-fullscreen");
 
+		--icon-size: 14px;
+
 		[data-fullscreen="true"] & {
 			--icon: icon("view-restore");
 		}

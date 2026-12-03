@@ -13,16 +13,30 @@
 	padding: 0;
 }
 
+// Indicator and icon, e.g. Create Channel's channel type
 .radioGroupOption_oJuRbG {
-	display: flex;
 	align-items: center;
+	display: grid;
+	grid-template-columns: auto 1fr;
+	row-gap: 0;
+
+	&.withLeadingIcon_oJuRbG {
+		grid-template-columns: auto auto 1fr;
+	}
 
 	[data-text-variant="body-md/normal"] {
 		@extend %text-normal;
 	}
+
+	.description_oJuRbG {
+		grid-column: -2;
+		margin-inline-start: 0;
+	}
 }
 
-.radioIndicator_oJuRbG {
+.radioIndicator_oJuRbG,
+.radioItemIcon_oJuRbG {
+	grid-row: span 2;
 	position: unset;
 }
 
