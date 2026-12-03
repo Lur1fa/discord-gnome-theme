@@ -57,8 +57,6 @@ Only the close button is shown by default. To match GNOME's titlebar buttons (Tw
 --titlebar-buttons-count: 3;
 ```
 
-The theme cannot read GNOME's setting itself.
-
 ### Nitro themes
 
 <picture>
