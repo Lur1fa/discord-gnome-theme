@@ -52,6 +52,16 @@ textarea[data-mana-component="text-area"] {
 	line-height: 1.25;
 }
 
+// Phone or email fields
+.input_b-mzk1.input_ZFr6bW {
+	padding: 0;
+}
+
+.input_ZFr6bW .inputField_ZFr6bW {
+	background: none;
+	outline: none;
+}
+
 .icon_0PLWhS {
 	&:not(.clearButton_0PLWhS, .iconButton_0PLWhS) {
 		@include util.icon("loupe-large");

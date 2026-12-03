@@ -56,7 +56,6 @@
 	}
 
 	.tabPanelScroller_y4ZEM5 {
-		gap: 34px;
 		padding: var(--dialog-spacing);
 	}
 }
@@ -220,7 +219,9 @@
 }
 
 // right side content
+// Activity tab, between its sections
 .scroller_5rJzHy {
+	gap: 34px;
 	padding: var(--dialog-spacing);
 	// thin scrollbar size
 	padding-inline-end: calc(var(--dialog-spacing) - 8px);
