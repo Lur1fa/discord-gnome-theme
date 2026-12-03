@@ -5,6 +5,13 @@
 	--icon: icon("edit-copy");
 }
 
+// PermissionsViewers button in profiles' role lists
+.vc-permviewer-role-button {
+	@include controls.icon-button("shield-full", var(--role-height));
+
+	border-radius: 999px;
+}
+
 // PreviewMessage
 // Undo the plugin's inline offsets on its button and on its (eye) icon in the
 // settings, which misalign them with the other ones
