@@ -1,10 +1,15 @@
+@use "sass:math";
 @use "typography";
 
 // Reference: _labels.scss
 
-html[style*="font-size: 100%"] {
-	// 16px -> 15px
-	font-size: 93.75%;
+// Discord's chat text size setting, a percentage of 16px on the root. Each one
+// scaled by 11/12, so the default 16px is GNOME's 11pt, like the theme's other
+// text
+@each $size in (75%, 87.5%, 93.75%, 100%, 112.5%, 125%, 150%) {
+	html[style*="font-size: #{$size}"] {
+		font-size: math.div($size * 11, 12);
+	}
 }
 
 ::placeholder {

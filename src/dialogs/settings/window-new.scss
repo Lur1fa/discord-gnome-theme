@@ -14,7 +14,8 @@
 	height: var(--headerbar-height);
 	padding: var(--titlebar-button-spacing);
 	padding-inline-start: var(--spacing);
-	z-index: 1;
+	// Above sticky previews, like Accessibility's
+	z-index: 2;
 	-webkit-app-region: drag;
 
 	:is(a, button, [role="button"], [role="link"], .clickable_56C_TT) {
