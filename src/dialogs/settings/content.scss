@@ -25,6 +25,11 @@
 .baseSettingWrapper_4Z2WJy {
 	justify-content: center;
 
+	// Custom settings showing nothing
+	&:empty {
+		display: none;
+	}
+
 	// Already a row
 	.baseControlItem_FiiQ6I {
 		background: none;
@@ -112,11 +117,12 @@
 		margin-block-start: -1px;
 	}
 
-	// Lists, related settings, field sets and expanded "Show more", not the
-	// insides of custom settings
+	// Lists, related settings, field sets, expanded "Show more" and accordions
+	// like Notifications' advanced settings, not the insides of custom settings
 	.container_Gl6U0S
 		> .stack_TWWX0S[data-direction="vertical"]:not(.baseSettingWrapper_4Z2WJy),
 	.container_Gl6U0S > fieldset > .stack_TWWX0S,
+	.react-aria-Disclosure > * > .stack_TWWX0S[data-direction="vertical"],
 	.collapsibleContainer_gdjnu7
 		.stack_TWWX0S[data-direction="vertical"]:not(.baseSettingWrapper_4Z2WJy) {
 		gap: 0;

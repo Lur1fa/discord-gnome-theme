@@ -76,6 +76,12 @@
 		margin-inline-start: var(--spacing);
 	}
 
+	// Send: centred by eye
+	.button_plpOf8::before,
+	[aria-label="Send Message"]::before {
+		mask-position: calc(50% + 1px) center;
+	}
+
 	// Not included in channel-text-area.scss since I disable scrolling only for
 	// the attachments card.
 	.scrollableContainer_2x8-Qn {
