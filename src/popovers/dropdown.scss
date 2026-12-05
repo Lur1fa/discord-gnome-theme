@@ -21,12 +21,17 @@
 	@include popover.container;
 }
 
+// On every option, the check only on the selected one's
 .selectedIcon_b5PEJH {
-	@include util.icon("check-plain");
-
+	height: var(--icon-size);
 	// Align with the item height
 	margin: var(--space-12) var(--menu_padding);
 	min-width: unset;
+	width: var(--icon-size);
+
+	[aria-selected="true"] > & {
+		@include util.icon("check-plain");
+	}
 
 	& > * {
 		display: none;
