@@ -179,3 +179,13 @@
 		@include controls.icon-button-circular;
 	}
 }
+
+// Profile editing's image tiles, like the avatar's: remove and reset
+// buttons
+.deleteButtonWrapper_HhFoZE {
+	--icon: icon("user-trash");
+
+	&.resetButton_HhFoZE {
+		--icon: icon("history-undo");
+	}
+}

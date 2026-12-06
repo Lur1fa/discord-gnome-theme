@@ -1,4 +1,5 @@
 @use "controls";
+@use "typography";
 @use "util";
 
 .card_BkGrJJ {
@@ -39,6 +40,13 @@
 	}
 }
 
+.matchingPostsRow_BkGrJJ {
+	background: none;
+	border: none;
+	height: auto;
+	padding: var(--spacing) 0 0;
+}
+
 .list_BkGrJJ > .content_JFqgFB {
 	--custom-forum-post-form-horizontal-padding: 0px;
 
@@ -55,6 +63,27 @@
 	// nitro theme
 	background-image: none;
 	box-shadow: var(--elevation-medium);
+
+	// Around "Older Posts", two lists
+	.card_BkGrJJ:has(+ .archivedDividerRow_BkGrJJ) > & {
+		border: none;
+		border-radius: 0 0 var(--card_radius) var(--card_radius);
+	}
+
+	.archivedDividerRow_BkGrJJ + .card_BkGrJJ > & {
+		border-radius: var(--card_radius) var(--card_radius) 0 0;
+	}
+
+	.archivedDividerRow_BkGrJJ + .card_BkGrJJ:last-of-type > & {
+		border-radius: var(--card_radius);
+	}
+}
+
+// "Older Posts"
+.archivedDivider_BkGrJJ {
+	@extend %heading;
+
+	color: var(--window-fg-color);
 }
 
 .pill_snX-u4 {
