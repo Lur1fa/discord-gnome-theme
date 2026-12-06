@@ -79,7 +79,11 @@
 	}
 }
 
-// "Older Posts"
+// "Older Posts", spaced like a group of rows
+.card_BkGrJJ.archivedDividerRow_BkGrJJ {
+	padding: 24px 0 12px;
+}
+
 .archivedDivider_BkGrJJ {
 	@extend %heading;
 

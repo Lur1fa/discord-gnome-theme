@@ -189,3 +189,13 @@
 		--icon: icon("history-undo");
 	}
 }
+
+// Profile editing's edit buttons over the avatar and banner
+.editButton_2IR9L0,
+.editButton_Pi_vdk {
+	--icon: icon("edit");
+
+	& > .button_F7qvhY {
+		@include controls.icon-button-circular;
+	}
+}
