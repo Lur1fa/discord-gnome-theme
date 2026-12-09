@@ -41,3 +41,65 @@
 .grid_7tmNTL {
 	grid-template-columns: repeat(5, minmax(0, 1fr));
 }
+// AutoMod's rules and Safety Setup's "Activity Alerts"
+.editCard_xX0l5K {
+	@include controls.card;
+
+	padding: 0;
+}
+
+.itemBodyInner_NKrv-e {
+	@include controls.card;
+}
+
+// Safety Setup: groups spaced, not separated
+.divider_VtZJ9m {
+	visibility: hidden;
+}
+
+.setupContainer_VtZJ9m > .container_VhFsFg {
+	@include controls.card;
+}
+
+// "Change", like Verification Level
+.groupContainer_-jRSmM {
+	@include controls.card;
+
+	overflow: hidden;
+	padding: 0;
+
+	.container_zYsR7a,
+	.clickableContainer_zYsR7a {
+		background: none;
+		border-radius: 0;
+	}
+
+	.backgroundModifierContainer_zYsR7a {
+		background: none;
+		border: none;
+		border-radius: 0;
+		padding: 10px 16px;
+
+		&:hover {
+			background-color: color-mix(in srgb, currentColor 3%, transparent);
+		}
+
+		&:active {
+			background-color: color-mix(in srgb, currentColor 8%, transparent);
+		}
+
+		&.noAction_zYsR7a {
+			background: none;
+		}
+	}
+
+	.groupCollapsedContainer_-jRSmM {
+		gap: 0;
+		padding: 0;
+	}
+
+	.groupCollapsedRow_CvaVSL {
+		background: none;
+		border-block-start: 1px solid var(--card-shade-color);
+	}
+}

@@ -1,4 +1,5 @@
 @use "controls";
+@use "popover";
 @use "typography";
 @use "util";
 
@@ -257,4 +258,44 @@
 
 		color: inherit;
 	}
+}
+
+// Profile editing's "Server Tag" dropdown and its popover
+.selectButtonPill_C3qxaU {
+	@include controls.button-basic-raised(
+		"&:hover, &[aria-expanded='true']",
+		"&:active"
+	);
+
+	border: none;
+	border-radius: 6px;
+}
+
+.isPlaceholder_C3qxaU .selectButtonContent_C3qxaU,
+.noTagOptionLabel_C3qxaU {
+	font-style: normal;
+}
+
+.listbox_C3qxaU {
+	@include popover.container;
+}
+
+// Profile editing's badges popover
+.popout_i44TZ4 {
+	@include popover.container($padding: 12px);
+}
+
+.badgeTile_i44TZ4 {
+	background: color-mix(in srgb, currentColor 10%, transparent);
+	border: none;
+	border-radius: var(--button_radius);
+}
+
+.overflowButton_i44TZ4 {
+	@include controls.icon-button-circular("menu");
+
+	--icon-button-size: 24px;
+	--icon-size: 12px;
+
+	position: absolute;
 }

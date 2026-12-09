@@ -69,3 +69,12 @@
 pre {
 	text-align: start;
 }
+
+// Headings focused when a dialog opens
+h1,
+h2,
+h3 {
+	&[tabindex="-1"] {
+		outline: none;
+	}
+}

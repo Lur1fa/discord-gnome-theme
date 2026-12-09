@@ -87,3 +87,50 @@
 	margin: auto;
 	padding-inline: var(--spacing);
 }
+
+// "Boost Goal"
+.container_BFMMcK {
+	border: none;
+	margin-inline: var(--spacing);
+	padding: 0 0 var(--spacing);
+
+	&::after {
+		display: none;
+	}
+
+	.progressContainer_BFMMcK {
+		background: color-mix(in srgb, currentColor 10%, transparent);
+		border-radius: var(--button_radius);
+		box-shadow: none;
+		height: 34px;
+		overflow: hidden;
+		transform: none;
+	}
+
+	&:hover .progressContainer_BFMMcK {
+		background: color-mix(in srgb, currentColor 15%, transparent);
+	}
+
+	&:active .progressContainer_BFMMcK {
+		background: color-mix(in srgb, currentColor 30%, transparent);
+	}
+
+	.progress_BFMMcK,
+	&:hover .progress_BFMMcK {
+		background: color-mix(in srgb, var(--accent-bg-color) 40%, transparent);
+		border-radius: inherit;
+		box-shadow: none;
+		inset: 0;
+	}
+
+	.text_BFMMcK {
+		color: inherit;
+		font-size: var(--document-font-size);
+		font-weight: bold;
+	}
+
+	.boostCountText_BFMMcK {
+		font-weight: normal;
+		opacity: 1;
+	}
+}

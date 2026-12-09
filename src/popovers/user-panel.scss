@@ -15,38 +15,17 @@
 .menuItem_nitlyF {
 	--icon: icon("right");
 
-	.menuOverlay_nitlyF:first-child & {
-		&:first-child {
-			--icon: icon("edit");
-		}
-
-		&:nth-child(2) > .menuItemInner_nitlyF {
-			// awful
-			$colors: (
-				online: "var(--success-color)",
-				idle: "var(--warning-color)",
-				dnd: "var(--destructive-color)",
-				offline: "var(--window-fg-muted)",
-			);
-
-			@each $status, $color in $colors {
-				&:has([mask="url(#svg-mask-status-#{$status})"]) {
-					color: #{$color};
-				}
-
-				@at-root #set-status-submenu-#{$status} {
-					color: #{$color};
-				}
-			}
-		}
+	// Counted from the end: optional groups, like "Checkpoint", come first
+	.menuOverlay_nitlyF:nth-last-child(2) &:first-child {
+		--icon: icon("edit");
 	}
 
-	.menuOverlay_nitlyF:nth-child(2) &:nth-child(2) {
+	.menuOverlay_nitlyF:last-child &:nth-child(2) {
 		--icon: icon("edit-copy");
+	}
 
-		& > .menuItemInner_nitlyF {
-			border: none;
-		}
+	.menuOverlay_nitlyF:last-child &:last-child > .menuItemInner_nitlyF {
+		border: none;
 	}
 
 	&::after {
@@ -67,6 +46,24 @@
 
 .menuItemInner_nitlyF {
 	@include controls.card;
+
+	// Status, by its icon
+	$colors: (
+		online: "var(--success-color)",
+		idle: "var(--warning-color)",
+		dnd: "var(--destructive-color)",
+		offline: "var(--window-fg-muted)",
+	);
+
+	@each $status, $color in $colors {
+		&:has([mask="url(#svg-mask-status-#{$status})"]) {
+			color: #{$color};
+		}
+
+		@at-root #set-status-submenu-#{$status} {
+			color: #{$color};
+		}
+	}
 
 	border-block-end: 1px solid var(--card-shade-color);
 	border-radius: 0;

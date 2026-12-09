@@ -587,6 +587,10 @@
 	[data-testid$="-download-btn"] {
 		@include -media-button($osd: true, $name: "folder-download");
 	}
+
+	[data-testid$="-open-in-media-viewer-btn"] {
+		@include -media-button($osd: true, $name: "image-round");
+	}
 }
 
 .wrapperAudio_FJ99sr {

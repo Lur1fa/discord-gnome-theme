@@ -71,3 +71,54 @@
 .headerContainer_vjZEv2 {
 	text-align: center;
 }
+
+// Server events
+.header__KoJTP.header_JG2DGL {
+	padding-inline: var(--dialog-spacing);
+
+	.iconButton_JG2DGL {
+		@include controls.titlebar-button;
+
+		color: inherit;
+		inset-block-start: var(--titlebar-button-spacing);
+		inset-inline-end: var(--titlebar-button-spacing);
+		position: absolute;
+	}
+}
+
+.card__wH91U {
+	@include controls.card($activatable-selector: "&");
+
+	padding: 0;
+
+	&.joined__wH91U {
+		box-shadow:
+			inset 0 0 0 2px var(--success-color),
+			var(--elevation-medium);
+	}
+
+	.divider__wH91U {
+		background-color: var(--card-shade-color);
+	}
+}
+
+// Create a server -> "Tell Us More About Your Server"
+.footer__KoJTP .footer_srE3KQ {
+	height: auto;
+
+	.textButton_nJgowo {
+		@include controls.button;
+
+		align-items: center;
+		background-color: transparent;
+		border-radius: 12px;
+		flex: 0 0 auto;
+		height: 44px;
+		padding-inline: 16px;
+		width: max-content;
+	}
+
+	.text_nJgowo {
+		text-decoration: none;
+	}
+}

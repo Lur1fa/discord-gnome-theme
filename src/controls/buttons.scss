@@ -88,6 +88,17 @@ $destructive_button_active_color: color-mix(
 	all: unset;
 }
 
+// "Expressive"
+.expressive_F7qvhY {
+	@include controls.button-accent;
+}
+
+.expressiveBackground_F7qvhY,
+.expressiveFill_F7qvhY,
+.expressiveHoverContainer_F7qvhY {
+	display: none;
+}
+
 // "Jump" over messages, in the inbox and search results. Opaque, it covers the
 // message's text.
 .jumpButton_gduzfv,
