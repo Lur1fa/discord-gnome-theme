@@ -18,6 +18,14 @@
 		flex-grow: 1;
 		height: 44px;
 	}
+
+	// Icon-only, e.g. Event Details' "Edit"
+	.button_F7qvhY:not(.hasText_F7qvhY) {
+		@include controls.button-basic-raised;
+
+		flex-grow: 0;
+		width: 44px;
+	}
 }
 
 // Without a body, e.g. "Log Out", whose text is the header's subtitle

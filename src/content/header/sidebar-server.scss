@@ -98,12 +98,17 @@
 		display: none;
 	}
 
+	// Clips the fill
+	.contentContainer_BFMMcK {
+		border-radius: var(--button_radius);
+		overflow: hidden;
+	}
+
 	.progressContainer_BFMMcK {
 		background: color-mix(in srgb, currentColor 10%, transparent);
-		border-radius: var(--button_radius);
+		border-radius: 0;
 		box-shadow: none;
 		height: 34px;
-		overflow: hidden;
 		transform: none;
 	}
 
@@ -118,7 +123,7 @@
 	.progress_BFMMcK,
 	&:hover .progress_BFMMcK {
 		background: color-mix(in srgb, var(--accent-bg-color) 40%, transparent);
-		border-radius: inherit;
+		border-radius: 0;
 		box-shadow: none;
 		inset: 0;
 	}

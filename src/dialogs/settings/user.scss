@@ -43,3 +43,51 @@
 		--icon: icon("up");
 	}
 }
+
+// Ignore & Block -> blocked and ignored accounts
+.card_lh6aTV {
+	background: none;
+	border-radius: 0;
+	box-shadow: none;
+	margin: -10px -16px;
+}
+
+.header_lh6aTV {
+	background: none;
+	height: auto;
+	padding: 10px 16px;
+}
+
+.usersList_lh6aTV {
+	padding: 0;
+}
+
+.row_lh6aTV,
+.loadMoreContainer_lh6aTV {
+	border-block-start: 1px solid var(--card-shade-color);
+}
+
+.row_lh6aTV {
+	border-block-end: none;
+	padding: 10px 16px;
+}
+
+// "Show N more"
+.loadMoreContainer_lh6aTV {
+	padding: 0;
+}
+
+.loadMoreButton_lh6aTV {
+	background: none;
+	border-radius: 0;
+	padding: 10px 16px;
+	width: 100%;
+
+	&:hover {
+		background-color: color-mix(in srgb, currentColor 3%, transparent);
+	}
+
+	&:active {
+		background-color: color-mix(in srgb, currentColor 8%, transparent);
+	}
+}
