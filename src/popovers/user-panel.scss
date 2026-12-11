@@ -47,7 +47,7 @@
 .menuItemInner_nitlyF {
 	@include controls.card;
 
-	// Status, by its icon
+	// Status submenu
 	$colors: (
 		online: "var(--success-color)",
 		idle: "var(--warning-color)",
@@ -56,10 +56,6 @@
 	);
 
 	@each $status, $color in $colors {
-		&:has([mask="url(#svg-mask-status-#{$status})"]) {
-			color: #{$color};
-		}
-
 		@at-root #set-status-submenu-#{$status} {
 			color: #{$color};
 		}

@@ -107,7 +107,8 @@
 	border: none;
 	padding: 0;
 
-	&:has(.headerTrailing_dvN-MP > [aria-label="Close"]) {
+	// With a close button
+	&:has(.headerTrailing_dvN-MP .button_F7qvhY) {
 		background-color: var(--window-bg-color);
 	}
 }
