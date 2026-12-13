@@ -137,6 +137,20 @@ $-row-icons: (
 	@include util.icon("lang-include");
 }
 
+// By the icon's label, suffixes included: "Voice icon", "Voice (Limited) icon"
+$-channel-icons: (
+	"Announcements": "bullhorn",
+	"Forum": "chat-bubbles-empty-inverted",
+	"Rules": "notepad",
+	"Voice": "phone-right-facing",
+);
+
+@each $type, $icon in $-channel-icons {
+	.iconContainer_TNyK-N[aria-label^="#{$type} "] {
+		--icon: icon(#{$icon});
+	}
+}
+
 .link_TNyK-N {
 	@include controls.button-basic-raised;
 
