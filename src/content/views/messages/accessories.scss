@@ -41,9 +41,16 @@
 		}
 	}
 
+	// At the fill's end, which it's inside of
 	.mediaBarGrabber_s1cr3c {
-		inset-inline-start: 0;
+		inset-inline: auto 0;
 		margin-block-start: 0;
+		margin-inline: 0 -10px;
+	}
+
+	// Within its outline's padding
+	.mediaBarWrapperVolume_s1cr3c {
+		width: 100%;
 	}
 
 	.mediaBarWrapper_s1cr3c {
