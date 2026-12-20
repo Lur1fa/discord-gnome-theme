@@ -74,7 +74,18 @@
 
 // Server events
 .header__KoJTP.header_JG2DGL {
+	gap: var(--spacing-2x);
+	justify-content: flex-start;
 	padding-inline: var(--dialog-spacing);
+
+	// The "|" before "Create Event"
+	.divider_JG2DGL {
+		display: none;
+	}
+
+	.icon_JG2DGL {
+		margin: 0;
+	}
 
 	.iconButton_JG2DGL {
 		@include controls.titlebar-button;

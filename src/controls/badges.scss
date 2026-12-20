@@ -1,0 +1,34 @@
+// Badges like "New", "Beta" and "Live"
+.badge_4guu7-,
+.base_lMvXrQ {
+	text-transform: none;
+}
+
+// Channel list's "N new mentions" and "N in voice"
+.bar_oJAkDB,
+.bar_t1P8Sn {
+	border: none;
+	border-radius: 999px;
+	box-shadow: var(--popover_shadow);
+	text-transform: none;
+}
+
+.barText_t1P8Sn {
+	text-transform: none;
+}
+
+.mention_oJAkDB,
+.mentionsBar_t1P8Sn {
+	background-color: var(--destructive-bg-color);
+	color: var(--destructive-fg-color);
+}
+
+.voiceBar_t1P8Sn {
+	background-color: var(--success-bg-color);
+
+	&,
+	.barText_t1P8Sn,
+	.voiceChannelsIcon_t1P8Sn {
+		color: var(--success-fg-color);
+	}
+}

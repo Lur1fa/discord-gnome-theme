@@ -41,6 +41,10 @@
 		"Close": "window-close",
 		"More": "menu",
 
+		// Pagers, like Billing's transaction history
+		"Next": "go-next",
+		"Previous": "go-previous",
+
 		// Password fields
 		"Hide Password": "eye-not-looking",
 		"View Password": "eye-open-negative-filled",
@@ -61,7 +65,10 @@
 
 		// User profile modal, editing panel
 		"Hide Styles": "sidebar-show",
-		"Show Styles": "larger-brush"
+		"Show Styles": "larger-brush",
+
+		// Typing indicator and display name styles
+		"Surprise Me": "dice"
 	)
 );
 
@@ -144,6 +151,7 @@
 		"Start Video Call": "camera-photo",
 		"Start Voice Call": "phone-right-facing",
 		"Threads": "chat-bubbles-empty-inverted",
+		"View Thread": "chat-bubbles-empty-inverted",
 	)
 );
 

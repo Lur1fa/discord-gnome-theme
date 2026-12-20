@@ -493,6 +493,35 @@
 	--custom-dvp-track-glow: none;
 }
 
+// Loading
+.loadingSpinner_hFq1lM {
+	backdrop-filter: none;
+	background: controls.$osd_bg_color;
+	border: none;
+	border-radius: 999px;
+	padding: 12px;
+
+	& > * {
+		display: none;
+	}
+
+	&::before {
+		animation: gnome-spinner 1s linear infinite;
+		border: 3px solid white;
+		border-inline-end-color: transparent;
+		border-radius: 50%;
+		content: "";
+		height: 24px;
+		width: 24px;
+	}
+}
+
+@keyframes gnome-spinner {
+	to {
+		transform: rotate(1turn) notimportant;
+	}
+}
+
 // The bar is as tall as the theme's buttons, whatever the player's size and
 // grows upwards. Otherwise they stick out, like in the media viewer.
 .videoFooterCont_hFq1lM {

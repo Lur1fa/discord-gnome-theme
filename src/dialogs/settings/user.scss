@@ -1,3 +1,5 @@
+@use "controls";
+
 .themeSelection_IhyaN_ {
 	border-radius: 50%;
 
@@ -89,5 +91,47 @@
 
 	&:active {
 		background-color: color-mix(in srgb, currentColor 8%, transparent);
+	}
+}
+
+// Appearance -> Typing Indicator
+.container_tDIt7X {
+	gap: 10px;
+}
+
+.preview_0RN3aF {
+	background-color: color-mix(in srgb, currentColor 5%, transparent);
+	border: none;
+	border-radius: var(--button_radius);
+	padding: var(--spacing-2x);
+}
+
+.chatInput_0RN3aF,
+.nitroUpsell_tDIt7X {
+	background-color: color-mix(in srgb, currentColor 7%, transparent);
+	border: none;
+	border-radius: var(--button_radius);
+}
+
+.rows_tDIt7X {
+	gap: 0;
+	margin: 0 -16px -10px;
+}
+
+.row_tDIt7X {
+	border-block-start: 1px solid var(--card-shade-color);
+	padding: 10px 16px;
+}
+
+// Emoji slots, buttons
+.slot_bIPr0b {
+	@include controls.button-basic-raised;
+
+	border: none;
+	border-radius: var(--button_radius);
+	color: inherit;
+
+	&.active_bIPr0b {
+		box-shadow: inset 0 0 0 2px var(--accent-color);
 	}
 }

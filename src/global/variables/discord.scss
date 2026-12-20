@@ -81,6 +81,37 @@
 	--status-warning-background: var(--warning-bg-color);
 	--status-warning-text: var(--warning-fg-color);
 
+	// Badges like "New" and "Beta"
+	$-badge-colors: (
+		critical: destructive,
+		expressive: accent,
+		primary: accent,
+		success: success,
+		warning: warning,
+	);
+
+	@each $k, $v in $-badge-colors {
+		--badge-#{$k}-background: color-mix(
+			in srgb,
+			var(--#{$v}-color) 20%,
+			transparent
+		);
+		--badge-#{$k}-border: transparent;
+		--badge-#{$k}-text: var(--#{$v}-color);
+	}
+
+	--badge-secondary-background: color-mix(
+		in srgb,
+		currentColor 10%,
+		transparent
+	);
+	--badge-secondary-border: transparent;
+	--badge-secondary-text: var(--window-fg-color);
+	// Counts
+	--badge-notification-background: var(--destructive-bg-color);
+	--badge-notification-border: transparent;
+	--badge-notification-text: var(--destructive-fg-color);
+
 	@each $k in icon text {
 		--#{$k}-status-dnd: var(--destructive-color);
 		--#{$k}-status-idle: var(--warning-color);
