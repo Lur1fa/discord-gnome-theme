@@ -71,10 +71,16 @@ $-label-indent: calc(var(--spacing) + #{popover.$icon-size} - 2px);
 		---label-indent: #{$-label-indent};
 	}
 
+	// Icons, leading ones included; Not emojies, like Add Reaction's
 	.vc-icon,
-	.iconContainerLeft_M3qk4j,
 	.iconContainer_M3qk4j:has(> .icon_M3qk4j) {
 		display: none;
+	}
+
+	.emojiIcon_M3qk4j {
+		height: 100%;
+		position: static;
+		width: 100%;
 	}
 
 	// sliders
