@@ -187,13 +187,9 @@
 	flex-direction: column-reverse;
 }
 
-// for banner
+// for banner, its wrapper has no class
 .contentRegion_jnk11m
-	> :is(
-		.contentRegionScroller_jnk11m,
-		.customColumn_jnk11m,
-		div:has(> .noticeRegion_jnk11m)
-	) {
+	> :is(.contentRegionScroller_jnk11m, .customColumn_jnk11m, div:not([class])) {
 	width: 100%;
 }
 
