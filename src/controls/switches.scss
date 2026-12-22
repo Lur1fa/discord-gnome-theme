@@ -2,8 +2,9 @@
 
 .switchIndicator_9AraPt {
 	@include controls.switch(
+		// The colors are for switches that only show a state, they have no input
 		$checked:
-			"&:where([style*='rgb(88, 101, 242);'], [style*='rgb(68, 82, 187);'])",
+			":where(.container_9AraPt:has(input:checked)) &, &:where([style*='rgb(88, 101, 242);'], [style*='rgb(68, 82, 187);'])",
 		$disabled: "&[style*='opacity: 0.5;']"
 	);
 }
