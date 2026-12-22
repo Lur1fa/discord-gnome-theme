@@ -30,3 +30,37 @@
 	// Not centered in centered dialogs, like the channel follow one's
 	text-align: start;
 }
+
+// Older dropdowns, with custom labels
+.select_uFkqU2 {
+	min-height: 34px;
+
+	&:not(.searchable_uFkqU2) {
+		@include controls.button-basic-raised;
+
+		border: none;
+		color: var(--window-fg-color);
+		padding: 5px 10px;
+	}
+
+	[data-variant="text-only"] > & {
+		background: none;
+	}
+}
+
+// With a search field
+.wrapper_uFkqU2 {
+	@include controls.text-field;
+
+	min-height: 34px;
+	padding: 0;
+}
+
+.searchInput_uFkqU2 {
+	font-size: var(--document-font-size);
+}
+
+.dropdownIcon_uFkqU2,
+.icons_uFkqU2 > svg:last-child {
+	@include util.icon("pan-down");
+}

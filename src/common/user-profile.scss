@@ -169,17 +169,6 @@
 	line-height: 1.25;
 }
 
-// Banner buttons
-.wrapper_1lPPox {
-	gap: var(--spacing);
-	inset-block-start: var(--spacing);
-	inset-inline-end: var(--spacing);
-
-	.bannerButton_C4gRrZ {
-		@include controls.icon-button-circular;
-	}
-}
-
 // Profile editing's image tiles, like the avatar's: remove and reset
 // buttons
 .deleteButtonWrapper_HhFoZE {

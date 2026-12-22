@@ -33,3 +33,41 @@
 .slider_p3RiOL {
 	--grabber-size: 20px;
 }
+
+// Newer sliders. Discord's inline size grows on hover.
+.slider_OnqacX {
+	--bar-size: 4px;
+	--grabber-size: 20px;
+}
+
+.barFill_OnqacX {
+	background-color: var(--accent-bg-color);
+	border: none;
+}
+
+.grabber_OnqacX {
+	border: none;
+	box-shadow:
+		0 0 0 1px rgba(0, 0, 6, 0.1),
+		0 2px 4px rgba(0, 0, 6, 0.2);
+}
+
+// Under its label, above the bar
+.mark_OnqacX {
+	gap: 2px;
+	justify-content: flex-start;
+}
+
+.markDash_OnqacX {
+	@extend %-mark-text;
+
+	background-color: currentColor;
+	height: 6px;
+	width: 1px;
+}
+
+.markValue_OnqacX {
+	@extend %-mark-text;
+
+	margin: 0;
+}

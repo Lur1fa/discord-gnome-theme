@@ -1,3 +1,4 @@
+@use "controls";
 @use "popover";
 
 // GIFs, stickers, emojis and apps. Clip the contents, they cover the outline.
@@ -11,4 +12,71 @@
 
 .contentWrapper_dyDYQj::after {
 	display: none;
+}
+
+// Soundboard
+.picker_1lN7Eh {
+	--background-base-low: var(--popover-bg-color);
+	--background-base-lower: var(--popover-bg-color);
+	// The search field mixes its color with it
+	--window-bg-color: var(--popover-bg-color);
+
+	// From a call, on its own
+	&:not(.inExpressionPicker_1lN7Eh) {
+		@include popover.container($padding: null);
+
+		// Clip the category list too
+		position: relative;
+	}
+}
+
+.header_6EKaag,
+.soundboardHeader_58b0l2 {
+	border: none;
+	box-shadow: none;
+}
+
+.settingsClickArea_-SUGNi {
+	@include controls.icon-button("speaker-3");
+
+	flex-shrink: 0;
+}
+
+.categoryIcon_X9_kMu {
+	border-radius: var(--button_radius);
+
+	&.selected_X9_kMu {
+		background-color: var(--selected-color);
+	}
+}
+
+.soundButtonWrapper_N99eHz {
+	border-radius: var(--button_radius);
+}
+
+.soundButton_N99eHz {
+	border-radius: var(--button_radius);
+
+	&:not(.soundAddButton_J7VcHX) {
+		@include controls.button-basic-raised;
+
+		border-color: transparent;
+	}
+
+	&.playing_N99eHz {
+		border-color: var(--accent-bg-color);
+	}
+}
+
+.soundName_N99eHz {
+	color: var(--window-fg-color);
+}
+
+// Covers the name on hover, in the button's color
+.buttonOverlayBackground_N99eHz {
+	background: color-mix(
+		in srgb,
+		var(--window-fg-color) 15%,
+		var(--popover-bg-color)
+	);
 }

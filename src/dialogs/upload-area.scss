@@ -1,0 +1,50 @@
+@use "dialog";
+@use "util";
+
+// Drag and drop
+.uploadArea_TLgD1o {
+	background: var(--background-scrim);
+}
+
+.bgScale_TLgD1o {
+	@include dialog.container;
+
+	// Like GTK's drop targets
+	outline: 2px solid var(--accent-bg-color);
+	outline-offset: -2px;
+}
+
+.inner_TLgD1o {
+	border: none;
+}
+
+.uploadDropModal_TLgD1o {
+	// Discord's drawings and their sparkles
+	.icon_TLgD1o,
+	.base_IXpFcz {
+		display: none;
+	}
+
+	.icons_TLgD1o {
+		@include util.icon("mail-attachment", $size: 48px);
+
+		color: var(--window-fg-muted);
+		margin-block-end: var(--spacing-2x);
+	}
+
+	.title_TLgD1o {
+		color: var(--window-fg-color);
+		font-size: 1.36rem;
+		font-weight: 800;
+	}
+
+	.instructions_TLgD1o {
+		color: var(--window-fg-muted);
+		font-size: var(--document-font-size);
+		line-height: 1.2;
+
+		pre {
+			text-align: center;
+		}
+	}
+}

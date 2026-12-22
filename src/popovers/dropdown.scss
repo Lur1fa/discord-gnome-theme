@@ -37,3 +37,44 @@
 		display: none;
 	}
 }
+
+// Older dropdowns
+.popout_uFkqU2 {
+	@include popover.container($padding: null);
+}
+
+// The hidden copy sets the popover's height
+.measurement_uFkqU2,
+.popout_uFkqU2:not(.searchableSelect_uFkqU2) {
+	padding: 8px;
+}
+
+.option_uFkqU2 {
+	background-color: transparent;
+	border-radius: var(--button_radius);
+	color: var(--popover-fg-color);
+	font-size: var(--document-font-size);
+	font-weight: normal;
+	min-height: 32px;
+	padding: 6px var(--menu_padding);
+
+	&:hover,
+	&.focused_uFkqU2 {
+		background-color: var(--hover-color);
+	}
+
+	// Virtualized, no room for the popover's padding
+	.searchableSelect_uFkqU2 & {
+		margin-inline: 8px;
+	}
+}
+
+.selectedIcon_uFkqU2 {
+	@include util.icon("check-plain");
+
+	color: inherit;
+
+	& > * {
+		display: none;
+	}
+}
