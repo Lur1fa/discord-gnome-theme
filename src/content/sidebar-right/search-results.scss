@@ -15,10 +15,7 @@
 
 .paginationDock_QHVbp3 {
 	border: none;
-	// --elevation-low
-	box-shadow:
-		0 -1px color-mix(in srgb, var(--headerbar-shade-color) 50%, transparent),
-		0 -2px 4px color-mix(in srgb, var(--headerbar-shade-color) 50%, transparent);
+	box-shadow: var(--elevation-low-up);
 }
 
 .searchHeader_DAJqRF {

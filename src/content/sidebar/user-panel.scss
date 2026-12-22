@@ -64,10 +64,7 @@
 	background: var(--secondary-sidebar-bg-color);
 	border: none;
 	border-radius: 0;
-	// --elevation-low
-	box-shadow:
-		0 -1px color-mix(in srgb, var(--headerbar-shade-color) 50%, transparent),
-		0 -2px 4px color-mix(in srgb, var(--headerbar-shade-color) 50%, transparent);
+	box-shadow: var(--elevation-low-up);
 	inset-block-end: 0;
 	inset-inline-start: var(--custom-guild-list-width);
 	width: calc(

@@ -85,11 +85,7 @@
 	position: relative;
 
 	&.showFade_dvN-MP::before {
-		// --elevation-low
-		box-shadow:
-			0 -1px color-mix(in srgb, var(--headerbar-shade-color) 50%, transparent),
-			0 -2px 4px
-				color-mix(in srgb, var(--headerbar-shade-color) 50%, transparent);
+		box-shadow: var(--elevation-low-up);
 		content: "";
 		inset: 0;
 		position: absolute;
