@@ -115,6 +115,8 @@ When adding rules:
 - Keep `:has()` narrow. Its subject needs a class (not `div:has()` or `li:has()`) and what follows it needs a class, attribute or tag (not `> :first-child`), or a single change can restyle the whole window.
 - Measure: compare a trace with and without the change.
 
+`bun run check` builds the theme and finds mistakes that Sass and browsers skip silently, like undefined variables and stylesheets missing from `src/index.scss`. Give it a folder with Discord's JS and CSS to also find classes that no longer exist.
+
 ## Unsupported list
 
 - Discord experiments
