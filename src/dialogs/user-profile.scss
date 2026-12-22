@@ -253,7 +253,7 @@
 	// Originally 16px, but --dialog-spacing-05x
 	gap: var(--spacing-2x);
 
-	.header_NcvRRg [data-text-variant="experimental/text-xs/medium"] {
+	.header_NcvRRg > [data-text-variant] {
 		@extend %heading;
 
 		color: inherit;
