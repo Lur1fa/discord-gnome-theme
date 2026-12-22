@@ -37,18 +37,23 @@
 	padding: var(--spacing);
 
 	// TODO: remove when it gets aria-labels again (fucking never)
-	.button_9U6LUN {
+	// Direct children only, buttons inside a wrapper are all a first child
+	.actionButtons_9U6LUN > .button_9U6LUN {
 		$-icons: (
 			1: "camera-disabled",
 			3: "record-screen",
 			5: "emoji-activities",
-			7: "bullhorn",
 		);
 
 		@each $k, $v in $-icons {
 			&:nth-child(#{$k}) {
 				--icon: icon(#{$v});
 			}
+		}
+
+		// Camera on
+		&.buttonActive_9U6LUN:first-child {
+			--icon: icon("camera-photo");
 		}
 	}
 }
