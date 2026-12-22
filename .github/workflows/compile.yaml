@@ -29,6 +29,9 @@ jobs:
       - name: Compile
         run: bun run build
 
+      - name: Check
+        run: bun check.js
+
       - name: Commit
         if: github.event_name != 'pull_request'
         run: |
@@ -41,3 +44,7 @@ jobs:
       - name: Push
         if: github.event_name != 'pull_request'
         run: git push --force origin dist
+
+      # Last, so that formatting doesn't hold back an update
+      - name: Formatting
+        run: bunx prettier --check .
