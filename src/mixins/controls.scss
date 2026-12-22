@@ -402,11 +402,11 @@ $toast_fg_color: white;
 		}
 
 		&:hover {
-			background-color: #4990e7;
+			background-color: color-mix(in srgb, var(--accent-bg-color) 90%, white);
 		}
 
 		&:active {
-			background-color: #2a6ab6;
+			background-color: color-mix(in srgb, var(--accent-bg-color) 80%, black);
 		}
 	}
 

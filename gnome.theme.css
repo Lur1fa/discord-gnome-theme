@@ -8,7 +8,7 @@
 
 :root {
 	/* Accent color */
-	/* Values: blue, teal, green, yellow, orange, red, pink, purple, slate */
+	/* Values: var(--accent-<name>), with blue, teal, green, yellow, orange, red, pink, purple or slate */
 	--option-accent-color: var(--accent-blue);
 
 	/* Window controls */

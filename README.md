@@ -45,7 +45,11 @@ If you'd like to configure it, put [gnome.theme.css][css-main] in `~/.config/ves
 
 ### Accent color
 
-In the theme's [CSS file][css-main] set `--option-accent-color` to one of: blue, teal, green, yellow, orange, red, pink, purple, slate.
+In the theme's [CSS file][css-main] set `--option-accent-color` to `var(--accent-<name>)`. The names are blue, teal, green, yellow, orange, red, pink, purple and slate. For example:
+
+```css
+--option-accent-color: var(--accent-teal);
+```
 
 ### Window controls
 

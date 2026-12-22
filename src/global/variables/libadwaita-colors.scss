@@ -60,7 +60,7 @@
 .theme-dark {
 	--standalone-color-oklab: max(l, 0.85) a b;
 
-	--accent-bg-color: var(--blue-3);
+	--accent-bg-color: var(--option-accent-color, var(--accent-blue));
 	--accent-fg-color: #ffffff;
 
 	--destructive-bg-color: var(--red-4);
