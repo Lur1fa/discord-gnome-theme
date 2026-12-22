@@ -14,6 +14,9 @@
       },
     },
   },
+  "overrides": {
+    "sass": "1.83.4",
+  },
   "packages": {
     "@csstools/postcss-sass": ["@csstools/postcss-sass@5.1.1", "", { "dependencies": { "@csstools/sass-import-resolve": "^1.0.0", "sass": "^1.69.5", "source-map": "~0.7.4" }, "peerDependencies": { "postcss": "^8.4.6" } }, "sha512-La7bgTcM6YwPBLqlaXg7lMLry82iLv1a+S1RmgvHq2mH2Zd57L2anjZvJC8ACUHWc4M9fXws93dq6gaK0kZyAw=="],
 

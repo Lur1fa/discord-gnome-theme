@@ -62,6 +62,8 @@ export default {
 			},
 		}),
 		postcssSassPlugin({
+			// Sass 1.92 keeps declarations that follow a nested rule in place, which
+			// reorders the CSS. The override in package.json is there for that.
 			silenceDeprecations: ["legacy-js-api", "mixed-decls"],
 			includePaths: ["src/mixins"],
 		}),
