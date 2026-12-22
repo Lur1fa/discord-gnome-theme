@@ -27,6 +27,7 @@ jobs:
         run: bun run build
 
       - name: Commit
+        if: github.event_name != 'pull_request'
         run: |
           git checkout -b dist
           git add -f dist
@@ -35,6 +36,7 @@ jobs:
           git commit -m "$(git log -1 --pretty=format:%B)"
 
       - name: Push
+        if: github.event_name != 'pull_request'
         uses: ad-m/github-push-action@master
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
