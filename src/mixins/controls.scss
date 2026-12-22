@@ -1,15 +1,10 @@
-@use "sass:color";
 @use "sass:list";
-@use "sass:math";
 @use "sass:string";
 @use "util";
 
 $osd_bg_color: rgb(0 0 0 / 70%);
 $osd_fg_color: rgb(255 255 255 / 90%);
 $osd-like-padding: 2px;
-
-$toast_bg_color: #505053;
-$toast_fg_color: white;
 
 @mixin -bold-font {
 	font-size: var(--document-font-size);
@@ -236,14 +231,6 @@ $toast_fg_color: white;
 	padding: $osd-like-padding;
 }
 
-@mixin osd-like-separator {
-	$-alpha: math.div(color.channel($osd_bg_color, "alpha"), 2) * 100%;
-
-	background-color: color-mix(in srgb, currentColor #{$-alpha}, transparent);
-	height: calc(100% - var(--spacing-2x) + #{$osd-like-padding} * 2);
-	margin: 0 var(--spacing);
-}
-
 @mixin titlebar-button {
 	@include icon-button($size: var(--titlebar-button-size));
 
@@ -467,36 +454,6 @@ $toast_fg_color: white;
 
 @mixin text-field-disabled {
 	opacity: var(--dim-level-opacity);
-}
-
-@mixin toast {
-	background: $toast_bg_color;
-	border-radius: 150px;
-	box-shadow:
-		0 1px 3px 1px rgb(0 0 6 / 7%),
-		0 2px 6px 2px rgb(0 0 6 / 3%);
-	color: $toast_fg_color;
-	margin: var(--spacing-2x);
-	margin-block-end: calc(var(--spacing-2x) * 2);
-	padding: var(--spacing);
-
-	--standalone-color-oklab: max(l, 0.85) a b;
-
-	--accent-color: oklab(
-		from var(--accent-bg-color) var(--standalone-color-oklab)
-	);
-	--destructive-color: oklab(
-		from var(--destructive-bg-color) var(--standalone-color-oklab)
-	);
-	--success-color: oklab(
-		from var(--success-bg-color) var(--standalone-color-oklab)
-	);
-	--warning-color: oklab(
-		from var(--warning-bg-color) var(--standalone-color-oklab)
-	);
-	--error-color: oklab(
-		from var(--error-bg-color) var(--standalone-color-oklab)
-	);
 }
 
 @mixin toggle-group {

@@ -5,7 +5,7 @@
 // 1. There will be *no support* for anything but English (US) because of
 //    potential performance issues (I did not test this, but there's a chance
 //    Discord doesn't like *that* many attribute selectors). You may instead
-//    create a gist with the built "dist/global/icons.css" file and import it.
+//    create a gist with the icon rules of the built "dist/index.css" and import it.
 //
 // 2. I forgot what I wanted to type here.
 
@@ -56,7 +56,6 @@
 	"aria-label",
 	(
 		// Image carousel modal
-		"Forward": "mail-forward",
 		"Open in Browser": "external-link",
 		"Save Image": "folder-download",
 		"Save Video": "folder-download",
@@ -109,7 +108,6 @@
 		"Enable Game Activity": "xbox-controller-none",
 		"Enable Silent Message": "bell-outline-none",
 		"Enable Silent Typing": "keyboard3-none",
-		"Encrypt Message": "padlock2",
 		"Open Translate Modal": "translate",
 		"Preview Message": "eye-open-negative-filled",
 
@@ -307,7 +305,6 @@
 		"EMOJI": "emoji-people",
 		"ENGAGEMENT": "info-outline",
 		"GUILD_AUTOMOD": "shield-full",
-		"GUILD_PREMIUM": "credit-card",
 		"GUILD_TEMPLATES": "folder-templates",
 		"INTEGRATIONS": "grid-large",
 		"INVITES": "paper-plane",
