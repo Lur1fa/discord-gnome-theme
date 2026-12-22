@@ -116,7 +116,11 @@
 // Create a server -> "Tell Us More About Your Server"
 .footer__KoJTP .footer_srE3KQ {
 	height: auto;
+}
 
+// "Back", there and in "Join a Server"
+.footer__KoJTP .footer_srE3KQ,
+.footer__KoJTP.footer_wGoWhP {
 	.textButton_nJgowo {
 		@include controls.button;
 
@@ -132,4 +136,9 @@
 	.text_nJgowo {
 		text-decoration: none;
 	}
+}
+
+// Create a server -> "Already have an invite?"
+.footer__KoJTP.footer_mZNRSI {
+	margin-block-start: var(--dialog-spacing-x05);
 }

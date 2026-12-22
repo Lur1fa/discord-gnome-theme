@@ -1,4 +1,5 @@
 @use "controls";
+@use "popover";
 @use "typography";
 
 .statusPickerModalMenu_nitlyF {
@@ -87,4 +88,47 @@
 
 .submenuIconWrapper_nitlyF {
 	display: none;
+}
+
+// Orbs
+.orbWalletContainer_hSuDqh {
+	@include popover.container($padding: 16px 0);
+}
+
+.orbChallengesCardContainer_hSuDqh {
+	border: none;
+	margin-block: var(--spacing-2x) 16px;
+	padding-inline: 16px;
+}
+
+.orbChallengesCard_hSuDqh {
+	gap: var(--spacing);
+	padding: 0;
+}
+
+.orbChallengesCardTitleBlock_hSuDqh {
+	padding: 0;
+}
+
+.orbChallengesList_hSuDqh {
+	@include controls.card;
+
+	overflow: hidden;
+	padding: 0;
+
+	.orbChallengeItemDivider_cj0lxg {
+		border-color: var(--card-shade-color);
+		margin: 0;
+		width: 100%;
+	}
+}
+
+.orbChallengeItem_cj0lxg {
+	border-radius: 0;
+	margin: 0;
+	padding: 10px 16px;
+
+	&.orbChallengeItemHovered_cj0lxg {
+		background: color-mix(in srgb, currentColor 3%, transparent);
+	}
 }
