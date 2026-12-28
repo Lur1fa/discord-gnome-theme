@@ -5,6 +5,8 @@
 
 // Check & radio items
 $-check-item: ".item_M3qk4j[aria-checked]:not(.switchItem_M3qk4j)";
+// Emoji, like in Add Reaction, in the new and the old menus
+$-emoji: ".emojiIcon_M3qk4j, .emoji_Bfljgp";
 $-label-indent: calc(var(--spacing) + #{popover.$icon-size} - 2px);
 
 .caret_M3qk4j {
@@ -71,15 +73,17 @@ $-label-indent: calc(var(--spacing) + #{popover.$icon-size} - 2px);
 		---label-indent: #{$-label-indent};
 	}
 
-	// Icons, leading ones included; Not emojies, like Add Reaction's
+	// Icons, leading ones included; Not emoji, which Discord marks as icons too
 	.vc-icon,
-	.iconContainer_M3qk4j:has(> .icon_M3qk4j) {
+	.iconContainer_M3qk4j:has(> .icon_M3qk4j:not(#{$-emoji})) {
 		display: none;
 	}
 
-	.emojiIcon_M3qk4j {
+	#{$-emoji} {
 		height: 100%;
-		position: static;
+		// Next to the radio button in the skin tone menu
+		inset-inline-start: var(---label-indent);
+		position: relative;
 		width: 100%;
 	}
 
